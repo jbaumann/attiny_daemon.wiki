@@ -4,7 +4,7 @@ Here you will find the details of the attiny_daemon implementation, hardware and
 
 Thank you, Joe
 
-Hardware Topics
+### Hardware Topics
 
 [[Programming the ATTiny]]
 
@@ -22,7 +22,8 @@ Hardware Topics
 
 [[Hardware Design]]
 
-Software Topics
+### Software Topics
+
 [[Priming the System]]
 
 [[Timeout vs. Sleeptime - aka the communication protocol]]
