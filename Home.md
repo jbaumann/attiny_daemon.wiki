@@ -16,11 +16,13 @@ Thank you, Joe
 
 [[The combined button/LED pin]]
 
-[[Different Uses for the Ext_V pin]]
+[[The Ext_V pin and its uses]]
 
-[[Extending the Hardware]]
+[[The different Voltages]]
 
 [[Hardware Design]]
+
+[[Extending the Hardware]]
 
 ### Software Topics
 
