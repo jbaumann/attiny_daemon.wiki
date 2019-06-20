@@ -8,8 +8,6 @@ Thank you, Joe
 
 [[Programming the ATTiny]]
 
-[[Installation on the Raspberry Pi]]
-
 [[Energy consumption]]
 
 [[I2C Communication]]
@@ -27,6 +25,8 @@ Thank you, Joe
 [[Extending the Hardware]]
 
 ### Software Topics
+
+[[Installation on the Raspberry Pi]]
 
 [[Priming the System]]
 
