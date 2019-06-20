@@ -5,7 +5,11 @@ If you have never programmed a bare-bones micro-controller before then the follo
 
 ## IDE Installation
 
-Simply download and install the Arduino IDE, then install the additional board definition by https://github.com/damellis/attiny (there should be enough tutorials if you do not yet know how to do it), and then we need an I2C implementation for the USI of the ATTiny. This can be found here: https://github.com/puuu/USIWire
+First download and install the Arduino IDE.
+
+Then install the additional board definition by https://github.com/damellis/attiny (there should be enough tutorials if you do not yet know how to do it). 
+
+Finally we need an I2C implementation for the USI of the ATTiny. This can be found here: https://github.com/puuu/USIWire
 
 ## Versions
 
