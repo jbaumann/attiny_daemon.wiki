@@ -40,6 +40,6 @@ Now, without connecting your board to the Raspberry, simply provide 3.3-5V to us
 
 The PCB has to be installed on pins 3, 4, 5, 6 with the ATTiny oriented inwards (i.e., hovering above the RPi). This means two pins are left of our four-pin female header. Please be careful to select the correct placement and verify it again before connecting the system to power.
 
-Having said that, there shouldn‘t be a problem if the connector is placed one row to far left or right, or even if it is plugged in on the wrong end of the header. The only way I see (without practical tests) to possibly destroy something is by installing the board facing outwards. But you won‘t do that, won‘t you?
+Having said that, there shouldn‘t be a problem if the connector is placed one row to the left or right of the correct position, or even if it is plugged in on the wrong end of the header. The only way I see (without practical tests) to possibly destroy something is by installing the board facing outwards. But you won‘t do that, won‘t you?
 
 Ok, and now check the placement of the board again.
