@@ -18,6 +18,8 @@ Thank you, Joe
 
 [[The Ext_V pin and its uses]]
 
+[[Measuring the Temperature]]
+
 [[The different Voltages]]
 
 [[Hardware Design]]
