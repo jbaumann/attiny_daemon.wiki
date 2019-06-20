@@ -16,3 +16,18 @@ Most probably the compiled software will work with newer version of the librarie
 
 Interestingly, when I tried the ATTinyCore by https://github.com/SpenceKonde/ATTinyCore, it generated a lot of problems when reading over the I2C. I will follow up on that later, but currently you have to install a board variant and a library instead of the integrated solution. As an interesting side note, the produced firmware was larger and needed more SRAM. Since the current version already is at about 90% of the available flash it might be more prudent to stay with the above solution even if it would be possible to get a running version with the ATTinyCore.
 
+# Compiling the Code
+
+Download all the files in the firmware subdirectory and open the corresponding directory in your Arduino IDE. Now change the target to „ATTiny 25/45/85“, change the processor to „ATTiny45“, and choose „8MHz(internal)“ as the processor frequency. Hit the compile button and the result should be a firmware that needs around 89-90% of the available flash and 36% of the SRAM (we need some space here because  we use a lot of function calls and local variables).
+
+In the main file ATTiny_Daemon there are a number of variables that are pre-initialized with sensible values. These can be changed, but I would advise against it, because they are safe for the first start and can later be changed without problems from the Raspberry. Most of these will be written to the EEPROM on the first start to survive resets of the ATTiny.
+
+# Uploading the code to the ATTiny
+
+The last step is to send the code to the chip. I recommend to use an [USBASP](https://www.fischl.de/usbasp/) in-circuit programmer which is amazingly simple to use. But if you have e.g. an Atmel AVRISP mk.II then that works equally well. Simply choose the correct programmer in the IDE and press the Upload button.
+
+# First Test (aka smoke test)
+
+If the upload was successful, remove the chip and place it on your board. This could be either a breadboard if you want to experiment, could be a proto board you soldered or the PCB that is provided in the hardware folder.
+
+Now, without connecting your board to the Raspberry, simply provide 3.3-5V to using the GND and Battery pins. The LED should start to flash in 1 second intervals. If that is the case, everything should work and you can plug it into the Raspberry Pi.
