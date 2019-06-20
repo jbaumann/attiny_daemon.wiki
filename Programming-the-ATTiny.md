@@ -30,6 +30,8 @@ In the main file ATTiny_Daemon.ino there are a number of variables that are pre-
 
 The last step is to send the code to the chip. I recommend to use an [USBASP](https://www.fischl.de/usbasp/) in-circuit programmer which is amazingly simple to use. But if you have e.g. an Atmel AVRISP mk.II then that works equally well. Simply choose the correct programmer in the IDE and press the Upload button.
 
+We are now uploading the firmware without any bootloader. Since we work with a barebone chip there are no disadvantages. The advantage for our case is that the chip boots at once into its setup()-function without any delay, which lets us react faster to restarts in precarious circumstances (i.e., with the power being around or below the shutdown power level).
+
 # First Test (aka smoke test)
 
 If the upload was successful, remove the chip and place it on your board. This could be either a breadboard if you want to experiment, could be a proto board you soldered or the PCB that is provided in the hardware folder.
