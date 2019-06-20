@@ -8,6 +8,8 @@ Thank you, Joe
 
 [[Programming the ATTiny]]
 
+[[Installation on the Raspberry Pi]]
+
 [[Energy consumption]]
 
 [[I2C Communication]]
