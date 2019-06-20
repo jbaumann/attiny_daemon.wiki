@@ -20,7 +20,7 @@ Thank you, Joe
 
 [[Measuring the Temperature]]
 
-[[The different Voltages]]
+[[The different Voltage Levels]]
 
 [[Hardware Design]]
 
