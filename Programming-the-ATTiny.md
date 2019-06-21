@@ -22,7 +22,7 @@ Interestingly, when I tried the ATTinyCore by https://github.com/SpenceKonde/ATT
 
 # Compiling the Code
 
-Download all the files in the firmware subdirectory and open the corresponding directory in your Arduino IDE. Now change the target to „ATTiny 25/45/85“, change the processor to „ATTiny45“, and choose „8MHz(internal)“ as the processor frequency. Hit the compile button and the result should be a firmware that needs around 89-90% of the available flash and 36% of the SRAM (we need some space here because  we use a lot of function calls and local variables).
+Download all the files in the firmware subdirectory and open the corresponding directory in your Arduino IDE. Now change the target to „ATTiny 25/45/85“, change the processor to „ATTiny45“, and choose „8MHz(internal)“ as the processor frequency. Hit the compile button and the result should be a firmware that needs around 93-94% of the available flash and 36% of the SRAM (we need to leave some space here because we use a lot of function calls and local variables).
 
 In the main file ATTiny_Daemon.ino there are a number of variables that are pre-initialized with sensible values. These can be changed, but I would advise against it, because they are safe for the first start and can later be changed without problems from the Raspberry. Most of these will be written to the EEPROM on the first start to survive resets of the ATTiny.
 
