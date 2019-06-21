@@ -16,6 +16,8 @@ Thank you, Joe
 
 [[The combined button/LED pin]]
 
+[[Compensating Measurement Errors]]
+
 [[The Ext_V pin and its uses]]
 
 [[Measuring the Temperature]]
