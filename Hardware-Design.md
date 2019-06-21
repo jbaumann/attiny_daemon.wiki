@@ -9,3 +9,15 @@ To guarantee that no current can be fed back to the RPi we use a diode, and addi
 An LED with a current-limiting resistor and a decoupling capacitor round the whole thing off. 
 
 <img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Schematic_cropped.png">
+
+## The PCB
+
+The basic idea here was to only use through-hole components so that beginners or persons with "not too steady" hands would be able to build it without problems. You can still have a surface-mounted LED if you want to, but you are not forced to (with the additional benefit of reduced height). 
+
+The following top view shows an overlap of the LED and P1 (the header used for the jumper), but the LED will be soldered on the bottom of the PCB, so there is no collision between the two. You can see that generally the components are packed tightly, even going so far as to place the capacitor inside the IC socket. But, if you want to solder your ATTiny directly (which I would strongly advise against), then simply solder the capacitor first from the bottom side.
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/Photo%20View%20Top.png" width=300>
+
+The header H2 is also supposed to be soldered from the bottom side. If you examine the following bottom view you can see the the contacts are formed in a way that allow you to solder the header lying flat on the PCB, thus reducing the height.
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/Photo%20View%20Bottom.png" width=300>
