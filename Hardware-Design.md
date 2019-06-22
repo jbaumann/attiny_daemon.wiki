@@ -14,7 +14,7 @@ One thing that might look a tad strange is the Reset pin on the header H2. ~~Eve
 
 ## Assembly on a Breadboard
 
-Building the circuit on a breadboard is dead simple. Normally you do not need the capacitor, you do not need the headers, and thus you only have the ATTiny, a button, a resistor and the LED (ignoring the voltage divider). An example breadboard assembly is the one I tested most of the time shown below.
+Building the circuit on a breadboard is dead simple. Normally you do not need the capacitor, you do not need the headers, and thus you only have the ATTiny, a button, a resistor and the LED (ignoring the voltage divider). An example breadboard assembly is shown below (in fact this is the one that I used for most tests).
 
 <img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Breadboard_small.jpg" width=300>
 <img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Breadboard_Raspberry_small.jpg" width=300>
