@@ -28,7 +28,7 @@ Thank you, Joe
 
 [[Hardware Design]]
 
-[[Extending the Hardware]]
+[[Modifying the Geekworm UPS HAT]]
 
 ### Software Topics
 
