@@ -8,8 +8,6 @@ To guarantee that no current can be fed back to the RPi we use a diode, and addi
 
 An LED with a current-limiting resistor and a decoupling capacitor round the whole thing off. 
 
-If you want to reduce the energy consumption then either choose a larger resistor value or do not solder the LED and resistor at all. But, even though the LED needs roughly the same current as the ATTiny when not sleeping, it is flashed only for short amounts of time (around 50ms) every second. Furthermore, when the voltage goes down to warn level the LED is flashed only every other second and at shutdown level only every 8 seconds. Thus even with an LED we have an average power consumption of less than 500 uA (meaning that with a 2.500mAh battery the ATTiny will run for another 1.000 hours before the battery protection circuit turns everything off).
-
 <img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Schematic_cropped.png">
 
 One thing that might look a tad strange is the Reset pin on the header H2. ~~Even though it might be nice to reset the ATTiny every now and then~~ it doesn‘t really provide additional functionality. But: We can program the fuses of the ATTiny in a way that allows us to use the RESET pin as a normal input/output pin. The disadvantage is that if you do that, you need a high-voltage programmer to program it anew  (i.e., to reset its fuses). This is no real problem because you can build such a programmer without problems on a breadboard, but it is cumbersome to develop for. Still, it is nice to have this as a possible extension on the hardware level.
