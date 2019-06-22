@@ -12,6 +12,15 @@ An LED with a current-limiting resistor and a decoupling capacitor round the who
 
 One thing that might look a tad strange is the Reset pin on the header H2. ~~Even though it might be nice to reset the ATTiny every now and then~~ it doesn‘t really provide additional functionality. But: We can program the fuses of the ATTiny in a way that allows us to use the RESET pin as a normal input/output pin. The disadvantage is that if you do that, you need a high-voltage programmer to program it anew  (i.e., to reset its fuses). This is no real problem because you can build such a programmer without problems on a breadboard, but it is cumbersome to develop for. Still, it is nice to have this as a possible extension on the hardware level.
 
+## Assembly on a Breadboard
+
+Building the circuit on a breadboard is dead simple. Normally you do not need the capacitor, you do not need the headers, and thus you only have the ATTiny, a button, a resistor and the LED (ignoring the voltage divider). An example breadboard assembly is the one I tested most of the time shown below.
+
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Breadboard_small.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Breadboard_Raspberry_small.jpg" width=300>
+
+You can see the black and red wires for GND and V_Bat, respectively, the orange wire is the wire that switches the Geekworm UPS on and off, and the green and yellow wire are used for I2C (SDA and SCL).
+
 ## The PCB
 
 The basic idea here was to only use through-hole components so that beginners or persons with "not too steady" hands would be able to build it without problems. You can still have a surface-mounted LED if you want to, but you are not forced to (with the additional benefit of reduced height). 
