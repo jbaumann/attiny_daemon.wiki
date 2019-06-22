@@ -15,4 +15,4 @@ The LED/button pin either lights the LED, in which case it is pulled to GND. Thi
 
 So, for the time being I‘m more than happy with the result and with the ATTiny continuing to run for 40 days off the remaining charge when the shutdown voltage has been reached.
 
-And as a reward for having read this to the end, here‘s a thought: When your ATTiny dies 40 days after power loss, this means that it might be the last thing on Earth to die after the Zombie-Apocalypse.
+And as a reward for having read this to the end, here‘s a thought: When your ATTiny dies 40 days after power loss, it might be the last thing on Earth to die after the Zombie-Apocalypse.
