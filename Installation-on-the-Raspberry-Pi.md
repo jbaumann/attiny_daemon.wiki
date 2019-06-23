@@ -15,7 +15,7 @@ Put the daemon files into a directory. The unit file references **/opt/attiny_da
 10. Check the log for irregularities: `journalctl -r -u attiny_daemon`
 11. Every **sleeptime** seconds the daemon should write a log entry
 
-# The long version
+# The long version (or, what is a unit file?)
 Writing a daemon today is simple work, all the heavy lifting is done by our trusty systemd (which today is prevalent on most Linux systems).
 
 ### The unit description
@@ -37,6 +37,9 @@ The final line is pretty important for our use case. Normally, when a service fa
 
 The service description contains the specifics of how to start our service. The service type we choose is **simple**, which means that the service is available simply after starting the executable referenced after `ExecStart`.
 
+The next step is to define the restart characteristics for our service. We want to restart always (even if the daemon exits without a set return code) and want it to restart after one second pause.
+
+And finally we want the daemon to run as user **pi**.
 
 ~~~~
 [Service]
@@ -57,3 +60,5 @@ WantedBy=sysinit.target
 ~~~~
 
 And this is it. Naturally, systemd offers a lot more flexibility and complexity than shown here, but as shown it can be very simple to define a service with it and thus a system daemon for Linux.
+
+You still need to execute the commands given before, but now it should be clear what happens behind the scenes.
