@@ -23,11 +23,11 @@ The documentation is not yet finished, but I will add to it over time.
 
 [[The combined button/LED pin]]
 
-[[Compensating Measurement Errors]]
-
 [[The Ext_V pin and its uses]]
 
 [[Measuring the Temperature]]
+
+[[Compensating Measurement Errors]]
 
 [[The different Voltage Levels]]
 
@@ -43,4 +43,3 @@ The documentation is not yet finished, but I will add to it over time.
 
 [[Timeout vs. Sleeptime - aka the communication protocol]]
 
-[[Writing a Daemon for systemd]]
