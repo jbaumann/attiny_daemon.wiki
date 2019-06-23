@@ -1,4 +1,4 @@
-Welcome to the ATTiny Daemon wiki!
+Welcome to the ATTiny Daemon Wiki!
 
 Here you find the details of the attiny_daemon implementation, hardware and software alike. 
 
