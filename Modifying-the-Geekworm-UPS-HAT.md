@@ -25,15 +25,17 @@ The first step is to remove the resistor R1 and solder a cable to the battery vo
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_First_Step_small.jpg" width=600>
 
-The second step is to solder a normal through-hole resistor onto the board. I suggest the you cut the resistor leads to length, fixate the resistor with a short piece of double-sided scotch tape and solder it then. You want one end of the resistor on the pin of diode D2 adjacent to the cable you soldered on diode D4. The other end connects to one of the pads of the resistor R1 that you just removed. The pad you have to use is the one that is oriented towards R14. After you have soldered the resistor you can attach a wire to the resistor lead that is soldered to the pad. The following picture shows the result.
+The second step is to solder a normal through-hole resistor onto the board. I suggest the you cut the resistor leads to length, fixate the resistor with a short piece of double-sided scotch tape and solder it then. You want one end of the resistor on the pin of diode D2 adjacent to the cable you soldered on diode D4. The other end connects to one of the pads of the resistor R1 that you just removed. The pad you have to use is the one that is oriented towards R14. After you have soldered the resistor you can attach a wire to the resistor lead that is soldered to the pad. 
+
+Additionally, I would suggest that you fixate the cables with double-sided scotch tape as well. This way you put less strain on the connections on the board.
+
+The following picture shows the result.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_small.jpg" width=600>
 
 The following picture shows the same modification on another board that I used for my first experiments to understand what happens under the hood. The yellow cable has since been removed and the orange cable been attached to the resistor. I also experimented with heat shrink tubing to get a better isolation, but I do not think it is really necessary.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_Too_small.jpg" width=600>
-
-Additionally, I would suggest that you fixate the cables with double-sided scotch tape as well. This way you put less strain on the connections on the board.
 
 ## Summary
 
