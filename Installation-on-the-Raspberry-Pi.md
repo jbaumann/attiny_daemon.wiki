@@ -1,5 +1,32 @@
 # Prerequisites
 
+## System
+
+We are going to communicate with the ATTiny Daemon using I2C. This means that we have to enable it on our Raspberry Pi (most probably you have done that already to read out the voltage from the Geekworm UPS HAT).
+
+If you have not done so, then start raspi-config with `sudo raspi-config`. Go to **Interfacing Options** and choose to enable I2C. You can now check that the I2C-bus is enabled:
+- After a reboot you should find message in the syslog that states that the i2c-module has been inserted.
+- Install the i2c-tools with `sudo apt install i2c-tools`. Now the command ì2cdetect -y 1` should output a table of entries. If there is a number, then the Raspberry has detected a device on this address. If you have connected both Geekwrom UPS HAT and ATTiny Daemon, you should get a result comparable to this:
+~~~~
+pi@raspberrypi:~ $ i2cdetect -y 1
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- -- -- -- -- -- -- -- -- -- -- -- -- 
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+30: -- -- -- -- -- -- 36 37 -- -- -- -- -- -- -- -- 
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+70: -- -- -- -- -- -- -- -- 
+~~~~
+
+
+## Python
+
+The daemon is written in Python 3. Even though Python 2 is still used very often it is deprecated and support for it will stop soon (at the beginning of 2020). 
+
+A modern Raspbian installation should have all necessary Python 3 packages, so there should be no need to install additional packages.
+
 # Installation as a Daemon
 
 ## The very short version
