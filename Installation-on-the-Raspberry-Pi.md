@@ -18,6 +18,7 @@ Put the daemon files into a directory. The unit file references **/opt/attiny_da
 # The long version
 Writing a daemon today is simple work, all the heavy lifting is done by our trusty systemd (which today is prevalent on most Linux systems).
 
+### The unit description
 Systemd takes a description file for a service (called a unit) that contains all necessary information for starting, restarting and stopping the service and uses this to guarantee that the service is run according to our wishes.
 
 Our unit file describes a very simple service that should be started very early after booting, but only after e.g., the syslog becomes available. So we start our description of the service with the name, the default dependencies (none), when to start (after the sysinit.target has been reached).
@@ -32,6 +33,10 @@ StartLimitIntervalSec=0
 
 The final line is pretty important for our use case. Normally, when a service fails and systemd tries to restart it, it uses start rate limiting to ensure that the system is not overload by it trying to restart a service. But when the rate limit is exceeded, the service is no longer restarted at all. And this behavior can be turned off by setting the value of `StartLimitIntervalSec` to the value 0.
 
+### The service description
+
+The service description contains the specifics of how to start our service. The service type we choose is **simple**, which means that the service is available simply after starting the executable referenced after `ExecStart`.
+
 
 ~~~~
 [Service]
@@ -42,10 +47,13 @@ RestartSec=1
 User=pi
 ~~~~
 
-Until now we have described the prerequisites for and the specifics of the service. But until now we do not define that systemd should actually start the service at all. This is done by the last part of our service definition that states that we want the service to be started by the sysinit.target.
+### The installation description
+
+Until now we have described the prerequisites for and the specifics of the service. But until now we do not define that systemd should actually start the service at all. This is done by the last part of our service definition that states that we want the service to be started by the sysinit.target. This is used by systemd when we enable as service to decide when and how to start it.
 
 ~~~~
 [Install]
 WantedBy=sysinit.target
 ~~~~
 
+And this is it. Naturally, systemd offers a lot more flexibility and complexity than shown here, but as shown it can be very simple to define a service with it and thus a system daemon for Linux.
