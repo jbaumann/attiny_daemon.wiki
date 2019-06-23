@@ -1,3 +1,6 @@
+# The very short version
+Put the daemon files into a directory. The unit file references **/opt/attiny_daemon**, so either use this or change the unit file. Install the unit as a system service, enable and start it. Check logs.
+
 # The short version
 
 1. Download the files in the **daemon** sub directory to your Raspberry Pi.
