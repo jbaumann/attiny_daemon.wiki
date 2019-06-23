@@ -1,7 +1,5 @@
 # Welcome to the ATTiny Daemon Wiki!
 
-Here you find the details of the attiny_daemon implementation, hardware and software alike. 
-
 The minimum you should read if you want to use the ATTiny Daemon are the following pages:
 - [[Modifying the Geekworm UPS HAT]] - here you learn how to do the hardware modification of the Geekworm UPS Hat
 - [[Programming the ATTiny]] - this text describes how you can compile the firmware on your computer
