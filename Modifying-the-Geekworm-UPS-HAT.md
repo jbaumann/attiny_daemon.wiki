@@ -33,16 +33,18 @@ The following picture shows the result.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_small.jpg" width=600>
 
-The following picture shows the same modification on another board that I used for my first experiments to understand what happens under the hood. The yellow cable has since been removed and the orange cable been attached to the resistor. I also experimented with heat shrink tubing to get a better isolation, but I do not think it is really necessary.
-
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_Too_small.jpg" width=600>
-
 ## Summary
 
 The modification of the Geekworm UPS HAT is very simple and provides the functionality we need to turn it into a real UPS with the help of our ATTiny Daemon. The steps are:
 - Remove R1
 - Solder a red cable to diode D4 as shown (battery voltage)
 - Solder a 150K resistor onto the board as shown
-- Solder an orange cable to the resistor lead as shown
+- Solder an orange cable to the resistor lead as shown (switch connection)
+
+## Additional footage
+The following picture shows the same modification on another board that I used for my first experiments to understand what happens under the hood. The yellow cable has since been removed and the orange cable been attached to the resistor. I also experimented with heat shrink tubing to get a better isolation, but I do not think it is really necessary.
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_Too_small.jpg" width=600>
+
 
 
