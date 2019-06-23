@@ -15,5 +15,37 @@ Put the daemon files into a directory. The unit file references **/opt/attiny_da
 10. Check the log for irregularities: `journalctl -r -u attiny_daemon`
 11. Every **sleeptime** seconds the daemon should write a log entry
 
-## Long version
+# The long version
+Writing a daemon today is simple work, all the heavy lifting is done by our trusty systemd (which today is prevalent on most Linux systems).
+
+Systemd takes a description file for a service (called a unit) that contains all necessary information for starting, restarting and stopping the service and uses this to guarantee that the service is run according to our wishes.
+
+Our unit file describes a very simple service that should be started very early after booting, but only after e.g., the syslog becomes available. So we start our description of the service with the name, the default dependencies (none), when to start (after the sysinit.target has been reached).
+
+~~~~
+[Unit]
+Description=ATTiny UPS Daemon
+DefaultDependencies=no
+After=sysinit.target
+StartLimitIntervalSec=0
+~~~~
+
+The final line is pretty important for our use case. Normally, when a service fails and systemd tries to restart it, it uses start rate limiting to ensure that the system is not overload by it trying to restart a service. But when the rate limit is exceeded, the service is no longer restarted at all. And this behavior can be turned off by setting the value of `StartLimitIntervalSec` to the value 0.
+
+
+~~~~
+[Service]
+Type=simple
+ExecStart=/opt/attiny_daemon/attiny_daemon.py
+Restart=always
+RestartSec=1
+User=pi
+~~~~
+
+Until now we have described the prerequisites for and the specifics of the service. But until now we do not define that systemd should actually start the service at all. This is done by the last part of our service definition that states that we want the service to be started by the sysinit.target.
+
+~~~~
+[Install]
+WantedBy=sysinit.target
+~~~~
 
