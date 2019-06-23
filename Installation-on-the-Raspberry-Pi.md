@@ -1,7 +1,12 @@
-# The very short version
+# Prerequisites
+
+# Installation as a Daemon
+
+## The very short version
+
 Put the daemon files into a directory. The unit file references **/opt/attiny_daemon**, so either use this or change the unit file. Install the unit as a system service, enable and start it. Check logs.
 
-# The short version
+## The short version
 
 1. Download the files in the **daemon** sub directory to your Raspberry Pi.
 2. Create a directory **/opt/attiny_daemon/** as the user **pi**: `mkdir /opt/attiny_daemon`
@@ -15,7 +20,7 @@ Put the daemon files into a directory. The unit file references **/opt/attiny_da
 10. Check the log for irregularities: `journalctl -r -u attiny_daemon`
 11. Every **sleeptime** seconds the daemon should write a log entry
 
-# The long version (or, what is a unit file?)
+## The long version (or, what is a unit file?)
 Writing a daemon today is simple work, all the heavy lifting is done by our trusty systemd (which today is prevalent on most Linux systems).
 
 ### The unit description
