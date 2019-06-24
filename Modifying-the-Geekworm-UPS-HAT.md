@@ -43,7 +43,7 @@ The modification of the Geekworm UPS HAT is very simple and provides the functio
 - Solder a 150K resistor onto the board as shown
 - Solder an orange cable to the resistor lead as shown (switch connection)
 
-## Additional footage
+## Additional footage (or Deleted Scenes)
 The following picture shows the same modification on another board that I used for my first experiments to understand what happens under the hood. And you can see that I experimented quite a lot...
 
 The yellow cable has since been removed and the orange cable been attached to the resistor. I also experimented with heat shrink tubing to get a better isolation, but I do not think it is really necessary. And yes, this board is also in use.
