@@ -35,6 +35,12 @@ The following picture shows the result.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_small.jpg" width=600>
 
+## Optional - Remove the I2C pull-up resistors
+
+The board has I2C resistors of its own, even though the Raspberry already provides 1k8 pull-up resistors. These additional resistors are not necessary and can be removed, reducing the power consumption during I2C communication from 3.3mA to 1.8mA. Simply desolder the resistors R2 and R6. You can locate them in the picture above between the QC label and the RPi connector.
+
+But during normal operation we have an I2C communication every e.g., 10s (depending on your configuration), and this lasts for maybe 500ms. We have two lines and if we assume that they are pulled down half the time, we have an additional average current of 75uA. Your call, but I didn‘t bother.
+
 ## Summary
 
 The modification of the Geekworm UPS HAT is very simple and provides the functionality we need to turn it into a real UPS with the help of our ATTiny Daemon. The steps are:
@@ -49,5 +55,4 @@ The following picture shows the same modification on another board that I used f
 The yellow cable has since been removed and the orange cable been attached to the resistor. I also experimented with heat shrink tubing to get a better isolation, but I do not think it is really necessary. And yes, this board is also in use.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_Too_small.jpg" width=600>
-
 
