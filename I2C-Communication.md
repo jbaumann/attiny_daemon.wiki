@@ -21,4 +21,7 @@ TL;DR: Everything is fine and dandy with our setup.
 
 ### I2C Protocol
 
+The USI implementation of the ATTiny is absolutely fantastic. It offloads most of the protocol implementation from the processor into the hardware (including clock stretching), and it even provides an interrupt capability for the start condition on the I2C bus that can wake the processor from deep sleep while delaying the I2C communication until it is awake. This makes it possible to do I2C communication directly from deep sleep and is the main reason that we can reach our low power consumption levels.
+
 ### Our Communication Protocol
+
