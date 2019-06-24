@@ -41,3 +41,4 @@ The documentation is not yet finished, but I will add to it over time.
 
 [[Timeout vs. Sleeptime - aka the communication protocol]]
 
+[[The Structure of the Python Daemon]]
