@@ -5,7 +5,9 @@ The problem with the Geekworm UPS is, as has been stated before that it is in fa
 
 [Brousant](https://brousant.nl/jm3/elektronica/104-geekworm-ups-for-raspberry-pi) provides a very nice and accurate analysis of the schematic of the Geekworm UPS HAT. Furthermore he provides a solution that uses a PIC microcontroller to implement the missing functionality. But as can be seen in the pictures he provides, this is anything but a plug&play solution.
 
-If we look at the [schematic](https://brousant.nl/jm3/images/geekworm-ups1.png) he reverse-engineered, then we get the distinct feeling that this is a simple idea („let us take a powerbank IC and use it as a UPS“) with a first fix for the voltage drop when the powerbank IC switches from external to battery voltage (the step-up converter ETA1096), then something that looks like a second fix (the two transistors Q1 and Q2, which, together with the capacitor C1, most probably allow the ETA1096 to stabilize its output), and finally an added feature, the MAX17048 to report the voltage (which is not connected to anything but the battery).
+If we look at the schematic (see below) he reverse-engineered, then we get the distinct feeling that this is a simple idea („let us take a powerbank IC and use it as a UPS“) with a first fix for the voltage drop when the powerbank IC switches from external to battery voltage (the step-up converter ETA1096), then something that looks like a second fix (the two transistors Q1 and Q2, which, together with the capacitor C1, most probably allow the ETA1096 to stabilize its output), and finally an added feature, the MAX17048 to report the voltage (which is not connected to anything but the battery).
+
+![Schematic of the Geekworm UPS HAT - by Brousant](https://brousant.nl/jm3/images/geekworm-ups1.png)
 
 Now the question is how can we introduce a minimal change to this schematic with which a battery will be charged when power is plugged back in. If we look at the schematic then the connection between R1 and Pin 5 of U3, the ETA9741, is the odd thing. If we cut this open, then all at once the ETA9741 is acting correctly and charging the battery as soon as power comes back. My hypothesis is that the voltage divider consisting of R1, R14 and R15 on one hand and R7 on the other hand pull the pin into a state that doesn't allow the chip to restart charging. It might have been better if R7 would have been connected to Vin instead.
 
@@ -47,6 +49,5 @@ The following picture shows the same modification on another board that I used f
 The yellow cable has since been removed and the orange cable been attached to the resistor. I also experimented with heat shrink tubing to get a better isolation, but I do not think it is really necessary. And yes, this board is also in use.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_Too_small.jpg" width=600>
-
 
 
