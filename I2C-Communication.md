@@ -24,4 +24,10 @@ TL;DR: Everything is fine and dandy with our setup.
 The USI implementation of the ATTiny is absolutely fantastic. It offloads most of the protocol implementation from the processor into the hardware (including clock stretching), and it even provides an interrupt capability for the start condition on the I2C bus that can wake the processor from deep sleep while delaying the I2C communication until it is awake. This makes it possible to do I2C communication directly from deep sleep and is the main reason that we can reach our low power consumption levels.
 
 ### Our Communication Protocol
+The protocol we use is so simple that I hesitate to call it a protocol at all. Every time data is sent a final byte is appended to that data containing the register that it is destined for. This holds true for both directions. While very simple and trivial, it still catches nearly all (in my observation, all) of the transmission errors on the bus.
 
+When the Raspberry wants to read a register and the final data byte is not equal to this register, then it retries to read after a timeout. 
+
+When the Raspberry wants to write a register, the ATTiny, upon receiving the data, verifies that the last byte of the data contains the register. If this is not the case, the attempt to write is ignored. The Raspberry, after writing, tries to read the same register to verify that the write was successful. If the value is not the same as the one written, it retries the write after a timeout.
+
+The number of retries and the length of the timeout are the same for read and write operations and can be changed in the daemon source.
