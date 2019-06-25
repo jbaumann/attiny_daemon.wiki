@@ -23,7 +23,7 @@ TL;DR: Everything is fine and dandy with our setup.
 
 The USI (Universal Serial Interface) implementation of the ATTiny is absolutely fantastic. It offloads most of the protocol implementation from the processor into the hardware (including clock stretching), and it even provides an interrupt capability for the start condition on the I2C bus that can wake the processor from deep sleep while delaying the I2C communication until it is awake. This makes it possible to do I2C communication directly from deep sleep and is the main reason that we can reach our low power consumption levels.
 
-One current hypothesis regarding the seldom read errors: The Raspberry implementation of I2C does not support clock stretching, and if the USI does that, then the Raspberry, ignoring it would simply read 0xFF values. We filter these on the daemon level.
+One current hypothesis regarding the seldom read errors: The Raspberry implementation of I2C does not support clock stretching, and if the USI does that, then the Raspberry, ignoring it, would simply read 0xFF values.
 
 ### Our Communication Protocol
 The protocol we use is so simple that I hesitate to call it a protocol at all. Every time data is sent a final byte is appended to that data containing the register that it is destined for. This holds true for both directions. While very simple and trivial, it still catches nearly all (in my observation, all) of the transmission errors on the bus.
