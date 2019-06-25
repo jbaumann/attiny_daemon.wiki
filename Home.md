@@ -31,6 +31,8 @@ The documentation is not yet finished, but I will add to it over time.
 
 [[Hardware Design]]
 
+[[Raspberry Pi Startup or how long can we pull the plug?]]
+
 [[Modifying the Geekworm UPS HAT]]
 
 ### Software Topics
