@@ -5,7 +5,7 @@ The effect depends on the LED, with most LEDs it is quite visible, I had one tha
 
 If our pin blinks the LED only 100ms, then it is unused for 90% of the time. And since our ATTiny is a wee bit short on pins, the logical conclusion is to use it for something else as well. And a button is the most obvious choice.
 
-## The Combination
+## The Implementation
 The LED is connected to the ATTiny and to Vcc (using a resistor). By pulling the pin to GND the LED lights up. If we now connect a button that is normally open to the pin and to GND, then as long as the button is not pressed the LED can be turned on and off without problems (see [schematic](https://github.com/jbaumann/attiny_daemon/blob/master/hardware/Schematic.pdf)). 
 
 If we press the button, then the pin is pulled to GND and the LED lights up. This could lead to problems if we would, at the same time, try to actively pull the pin high as an output, but as long as we don‘t do that (and why should we?) we are safe. Even better, we have a very nice direct user feedback.
