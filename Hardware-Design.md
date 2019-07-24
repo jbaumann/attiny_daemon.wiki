@@ -34,3 +34,7 @@ The following top view shows an overlap of the LED and P1 (the header used for t
 The header H2 is also supposed to be soldered from the bottom side. If you examine the following bottom view you can see the the contacts are formed in a way that allow you to solder the header lying flat on the PCB, thus reducing the height.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/Photo%20View%20Bottom.png" width=300>
+
+The picture of the actual PCB shows the result: 
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTiny_PCB_Photo.jpg" width=300>
