@@ -41,6 +41,7 @@ The picture of the naked and the populated PCB show the result (and yes, the hea
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTiny_PCB_Populated.jpg" width=300>
 
 And finally we have a view of the PCB installed on top of the Geekworm UPS HAT on a Raspberry Pi Zero W.
+
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTIny_Daemon_installed_overview.jpg" width=300>
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTIny_Daemon_installed.jpg" width=300>
 
