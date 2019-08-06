@@ -18,8 +18,8 @@ One thing that might look a tad strange is the Reset pin on the header H2. ~~Eve
 
 Building the circuit on a breadboard is dead simple. Normally you do not need the capacitor, you do not need the headers, and thus you only have the ATTiny, a button, a resistor and the LED (ignoring the voltage divider). An example breadboard assembly is shown below (in fact this is the one that I used for most tests).
 
-<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Breadboard_small.jpg" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Breadboard_Raspberry_small.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/breadboard/Breadboard_small.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/breadboard/Breadboard_Raspberry_small.jpg" width=300>
 
 You can see the black and red wires for GND and V_Bat, respectively, the orange wire is the wire that switches the Geekworm UPS on and off, and the green and yellow wire are used for I2C (SDA and SCL).
 
