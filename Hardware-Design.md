@@ -10,7 +10,7 @@ To guarantee that no current can be fed back to the RPi we use a diode, and addi
 
 An LED with a current-limiting resistor and a decoupling capacitor round the whole thing off. 
 
-<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/Schematic_cropped.png">
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/v1.7/Schematic_cropped.png">
 
 One thing that might look a tad strange is the Reset pin on the header H2. ~~Even though it might be nice to reset the ATTiny every now and then~~ it doesn‘t really provide additional functionality. But: We can program the fuses of the ATTiny in a way that allows us to use the RESET pin as a normal input/output pin. The disadvantage is that if you do that, you need a high-voltage programmer to program it anew  (i.e., to reset its fuses). This is no real problem because you can build such a programmer without problems on a breadboard, but it is cumbersome to develop for. Still, it is nice to have this as a possible extension on the hardware level.
 
@@ -29,19 +29,19 @@ The basic idea here was to only use through-hole components so that beginners or
 
 The following top view shows an overlap of the LED and P1 (the header used for the jumper), but the LED will be soldered on the bottom of the PCB, so there is no collision between the two. You can see that generally the components are packed tightly, even going so far as to place the capacitor inside the IC socket. But, if you want to solder your ATTiny directly (which I would strongly advise against), then simply solder the capacitor first from the bottom side.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/Photo%20View%20Top.png" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/Photo%20View%20Top.png" width=300>
 
 The header H2 is also supposed to be soldered from the bottom side. If you examine the following bottom view you can see the the contacts are formed in a way that allow you to solder the header lying flat on the PCB, thus reducing the height.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/Photo%20View%20Bottom.png" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/Photo%20View%20Bottom.png" width=300>
 
 The picture of the naked and the populated PCB show the result (and yes, the header is a little bit lopsided, but it works fine): 
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTiny_PCB_Photo.jpg" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTiny_PCB_Populated.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Photo.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Populated.jpg" width=300>
 
 And finally we have a view of the PCB installed on top of the Geekworm UPS HAT on a Raspberry Pi Zero W.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTIny_Daemon_installed_overview.jpg" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/ATTIny_Daemon_installed.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed_overview.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed.jpg" width=300>
 
