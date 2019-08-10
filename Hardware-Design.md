@@ -10,7 +10,7 @@ To guarantee that no current can be fed back to the RPi we use a diode, and addi
 
 An LED with a current-limiting resistor and a decoupling capacitor round the whole thing off. 
 
-<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/v1.7/Schematic_cropped.png">
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/v1.8/Schematic_ATTinyDaemon_cropped.png">
 
 One thing that might look a tad strange is the Reset pin on the header H2. ~~Even though it might be nice to reset the ATTiny every now and then~~ it doesn‘t really provide additional functionality. But: We can program the fuses of the ATTiny in a way that allows us to use the RESET pin as a normal input/output pin. The disadvantage is that if you do that, you need a high-voltage programmer to program it anew  (i.e., to reset its fuses). This is no real problem because you can build such a programmer without problems on a breadboard, but it is cumbersome to develop for. Still, it is nice to have this as a possible extension on the hardware level.
 
