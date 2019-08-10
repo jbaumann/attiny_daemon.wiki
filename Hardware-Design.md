@@ -39,12 +39,12 @@ The header H2 is also supposed to be soldered from the bottom side. If you exami
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8/Photo_Bottom_View.png" width=300>
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/Photo_Bottom_View.png" width=300>
 
-The picture of the naked and the populated PCB show the result (and yes, the header is a little bit lopsided, but it works fine): 
+The picture of the naked and the populated PCB (this is the old version v1.7) show the result (and yes, the header is a little bit lopsided, but it works fine): 
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Photo.jpg" width=300>
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Populated.jpg" width=300>
 
-And finally we have a view of the PCB installed on top of the Geekworm UPS HAT on a Raspberry Pi Zero W.
+And finally we have a view of the PCB (v1.7) installed on top of the Geekworm UPS HAT on a Raspberry Pi Zero W.
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed_overview.jpg" width=300>
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed.jpg" width=300>
