@@ -48,3 +48,5 @@ The documentation is not yet finished, but I will add to it over time.
 [[ATTiny Startup]]
 
 [[The Config File]]
+
+[[Semantic Versioning]]
