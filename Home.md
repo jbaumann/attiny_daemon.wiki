@@ -49,4 +49,4 @@ The documentation is not yet finished, but I will add to it over time.
 
 [[The Config File]]
 
-[[Semantic Versioning]]
+[[Compatibility Checks and Semantic Versioning]]
