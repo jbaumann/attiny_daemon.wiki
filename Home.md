@@ -45,6 +45,6 @@ The documentation is not yet finished, but I will add to it over time.
 
 [[The Structure of the Python Daemon]]
 
-[[Resetting the ATTiny]]
+[[ATTiny Startup]]
 
 [[The Config File]]
