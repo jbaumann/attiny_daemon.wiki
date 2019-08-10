@@ -27,13 +27,17 @@ You can see the black and red wires for GND and V_Bat, respectively, the orange 
 
 The basic idea here was to only use through-hole components so that beginners or persons with "not too steady" hands would be able to build it without problems. You can still have a surface-mounted LED if you want to, but you are not forced to (with the additional benefit of reduced height). 
 
-The following top view shows an overlap of the LED and P1 (the header used for the jumper), but the LED will be soldered on the bottom of the PCB, so there is no collision between the two. You can see that generally the components are packed tightly, even going so far as to place the capacitor inside the IC socket. But, if you want to solder your ATTiny directly (which I would strongly advise against), then simply solder the capacitor first from the bottom side.
+Two different versions of the PCB exist, one that covers only the four pins we need, the other covering the additional two power pins on the side of the RPi connector and offering a mounting hole for securing the PCB on top of the RPi.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/Photo%20View%20Top.png" width=300>
+The following top view of the two variants shows an overlap of the LED and P1 (the header used for the jumper), but the LED will be soldered on the bottom of the PCB, so there is no collision between the two. You can see that generally the components are packed tightly, even going so far as to place the capacitor inside the IC socket. But, if you want to solder your ATTiny directly (which I would strongly advise against), then simply solder the capacitor first from the bottom side.
 
-The header H2 is also supposed to be soldered from the bottom side. If you examine the following bottom view you can see the the contacts are formed in a way that allow you to solder the header lying flat on the PCB, thus reducing the height.
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8/Photo_Top_View.png" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/Photo_Top_View.png" width=300>
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/Photo%20View%20Bottom.png" width=300>
+The header H2 is also supposed to be soldered from the bottom side. If you examine the following bottom view on either of the variants you can see the the contacts are formed in a way that allow you to solder the header lying flat on the PCB, thus reducing the height.
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8/Photo_Bottom_View.png" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/Photo_Bottom_View.png" width=300>
 
 The picture of the naked and the populated PCB show the result (and yes, the header is a little bit lopsided, but it works fine): 
 
@@ -44,4 +48,3 @@ And finally we have a view of the PCB installed on top of the Geekworm UPS HAT o
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed_overview.jpg" width=300>
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed.jpg" width=300>
-
