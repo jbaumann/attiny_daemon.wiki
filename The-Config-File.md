@@ -21,13 +21,12 @@ another file with an arbitrary path can be provided as a config file.
 # The Options
 
 | Option Name | Default | Comment |
-| --- | --- | --- |
-| i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally |
+| :--- | :---: | :--- |
+| primed | true | This option arms the ATTiny Daemon. As long as this option is set to `false`you can experiment and read all values of the ATTiny Daemon without it influencing your system in any way (apart from showing up as an I2C device) |
+| loglevel | DEBUG | This is the log level for all messages in the system log file. Available levels are DEBUG, INFO, WARNING, ERROR, CRITICAL |
 | button function | shutdown | The possible options are shutdown, reboot and nothing |
-| timeout | 60 | |
-| sleeptime | 20 | |
-| primed | true | |
-| loglevel | DEBUG | |
+| timeout | 60 | This is the time in seconds until the ATTiny decides that the RPi has shut down and has to be restarted by resetting it|
+| sleeptime | 20 | This is the sleep time in seconds for the daemon until it checks the ATTiny Daemon for the next time |
 | force shutdown | True | |
 | shutdown voltage | 3200 | This is the voltage at which the ATTiny Daemon executes a hard shutdown |
 | warn voltage | 3400 | This is the voltage at which the ATTiny Daemon warns the RPi to shut down |
@@ -38,3 +37,6 @@ another file with an arbitrary path can be provided as a config file.
 | external voltage coefficient | 1818 | |
 | temperature constant | -270 | |
 | temperature coefficient | 1000 | |
+| i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally |
+
+NB: The difference between timeout and sleeptime (in the default configuration 40 seconds) should allow the RPi to fully reboot. If the time is not sufficient, then the ATTiny Daemon might reset the system just before it comes online again.
