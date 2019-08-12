@@ -31,12 +31,12 @@ another file with an arbitrary path can be provided as a config file.
 | shutdown voltage | 3200 | This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
 | warn voltage | 3400 | This is the voltage in Millivolts at which the ATTiny Daemon warns the RPi to shut down. |
 | restart voltage | 3900 | At this voltage (in Millivolts) the ATTiny tries to restart the RPi if it is not running. |
-| battery voltage coefficient | 1000 | This is the coefficient used as a factor for the battery voltage (times 1.000). |
-| battery voltage constant | 0 | This is the constant added to the battery voltage after the multiplication (times 1.000).|
-| external voltage coefficient | 1818 | |
-| external voltage constant | 0 | |
-| temperature coefficient | 1000 | |
-| temperature constant | -270 | |
+| battery voltage coefficient | 1000 | This is the coefficient used as a factor with which the battery voltage measurement is multiplied (times 1.000). |
+| battery voltage constant | 0 | This is the constant added to the battery voltage measurement after the multiplication (times 1.000).|
+| external voltage coefficient | 1818 | This is the coefficient used as a factor with which the external voltage measurement is multiplied (times 1.000).|
+| external voltage constant | 0 | This is the constant added to the external voltage measurement after the multiplication (times 1.000). |
+| temperature coefficient | 1000 | This is the coefficient used as a factor with which the temperature measurement is multiplied (times 1.000).|
+| temperature constant | -270 | This is the constant added to the temperature measurement after the multiplication (times 1.000).|
 | i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally. |
 
 NB: The difference between timeout and sleeptime (in the default configuration 40 seconds) should allow the RPi to fully reboot. If the time is not sufficient, then the ATTiny Daemon might reset the system just before it comes online again.
