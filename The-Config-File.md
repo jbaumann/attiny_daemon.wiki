@@ -4,7 +4,7 @@ The configuration file is a simple textual file that begins with a header line d
 
 `[attinydaemon]`
 
-Following this are the option. If an option is missing at startup, the daemon determines the value that is currently set in the ATTiny Daemon and copies it to the config file. An example config file can be found in the [daemon subdirectory](https://github.com/jbaumann/attiny_daemon/tree/master/daemon).
+Following this are the option. If an option is missing at startup, the daemon determines the value that is currently set in the ATTiny Daemon and copies it to the config file. An example config file can be found in the [here](https://github.com/jbaumann/attiny_daemon/tree/master/daemon/attiny_daemon.cfg).
 
 If you change a value of an existing option in the configuration file, then the daemon writes to new value to the ATTiny Daemon after a restart of the daemon. You can either reboot the system or execute the following command (assuming you used the service file for the installation of the daemon):
 
