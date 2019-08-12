@@ -27,16 +27,17 @@ another file with an arbitrary path can be provided as a config file.
 | button function | shutdown | The possible options are `shutdown`, `reboot` and `nothing`. |
 | timeout | 60 | This is the time in seconds until the ATTiny decides that the RPi has shut down and has to be restarted by resetting it.|
 | sleeptime | 20 | This is the sleep time in seconds for the daemon until it checks the ATTiny Daemon for the next time. |
-| force shutdown | True | If this option is set (and the option primed as well), then the system does a hard shutdown at the shutdown voltage by turning of the Geekworm UPS. |
+| force shutdown | True | If this option is set (and the option primed as well), then the system does a hard shutdown at the shutdown voltage by turning off the Geekworm UPS. |
 | shutdown voltage | 3200 | This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
 | warn voltage | 3400 | This is the voltage in Millivolts at which the ATTiny Daemon warns the RPi to shut down. |
 | restart voltage | 3900 | At this voltage (in Millivolts) the ATTiny tries to restart the RPi if it is not running. |
-| battery voltage coefficient | 1000 | This is the coefficient used as a factor with which the battery voltage measurement is multiplied (times 1.000). |
-| battery voltage constant | 0 | This is the constant added to the battery voltage measurement after the multiplication (times 1.000).|
-| external voltage coefficient | 1818 | This is the coefficient used as a factor with which the external voltage measurement is multiplied (times 1.000).|
-| external voltage constant | 0 | This is the constant added to the external voltage measurement after the multiplication (times 1.000). |
-| temperature coefficient | 1000 | This is the coefficient used as a factor with which the temperature measurement is multiplied (times 1.000).|
-| temperature constant | -270 | This is the constant added to the temperature measurement after the multiplication (times 1.000).|
+| battery voltage coefficient | 1000 | This is the coefficient used as a factor with which the battery voltage measurement is multiplied (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
+| battery voltage constant | 0 | This is the constant added to the battery voltage measurement after the multiplication (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
+| external voltage coefficient | 1818 | This is the coefficient used as a factor with which the external voltage measurement is multiplied (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
+| external voltage constant | 0 | This is the constant added to the external voltage measurement after the multiplication (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation.  |
+| temperature coefficient | 1000 | This is the coefficient used as a factor with which the temperature measurement is multiplied (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
+| temperature constant | -270 | This is the constant added to the temperature measurement after the multiplication (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
 | i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally. |
 
-NB: The difference between timeout and sleeptime (in the default configuration 40 seconds) should allow the RPi to fully reboot. If the time is not sufficient, then the ATTiny Daemon might reset the system just before it comes online again.
+# Comments
+The difference between timeout and sleeptime (in the default configuration 40 seconds) should allow the RPi to fully reboot. If the time is not sufficient, then the ATTiny Daemon might reset the system just before it comes online again.
