@@ -18,8 +18,8 @@ One thing that might look a tad strange is the Reset pin on the header H2. ~~Eve
 
 Building the circuit on a breadboard is dead simple. Normally you do not need the capacitor, you do not need the headers, and thus you only have the ATTiny, a button, a resistor and the LED (ignoring the voltage divider). An example breadboard assembly is shown below (in fact this is the one that I used for most tests).
 
-<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/breadboard/Breadboard_small.jpg" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/breadboard/Breadboard_Raspberry_small.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/breadboard/Breadboard_small.jpg" width=33%>
+<img src="https://github.com/jbaumann/attiny_daemon/raw/master/hardware/breadboard/Breadboard_Raspberry_small.jpg" width=33%>
 
 You can see the black and red wires for GND and V_Bat, respectively, the orange wire is the wire that switches the Geekworm UPS on and off, and the green and yellow wire are used for I2C (SDA and SCL).
 
@@ -31,20 +31,20 @@ Two different versions of the PCB exist, one that covers only the four pins we n
 
 The following top view of the two variants shows an overlap of the LED and P1 (the header used for the jumper), but the LED will be soldered on the bottom of the PCB, so there is no collision between the two. You can see that generally the components are packed tightly, even going so far as to place the capacitor inside the IC socket. But, if you want to solder your ATTiny directly (which I would strongly advise against), then simply solder the capacitor first from the bottom side.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8/Photo_Top_View.png" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/Photo_Top_View.png" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8/Photo_Top_View.png" width=33%>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/Photo_Top_View.png" width=33%>
 
 The header H2 is also supposed to be soldered from the bottom side. If you examine the following bottom view on either of the variants you can see the the contacts are formed in a way that allow you to solder the header lying flat on the PCB, thus reducing the height.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8/Photo_Bottom_View.png" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/Photo_Bottom_View.png" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8/Photo_Bottom_View.png" width=33%>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/Photo_Bottom_View.png" width=33%>
 
 The picture of the naked and the populated PCB (this is the old version v1.7) show the result (and yes, the header is a little bit lopsided, but it works fine): 
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Photo.jpg" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Populated.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Photo.jpg" width=33%>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTiny_PCB_Populated.jpg" width=33%>
 
 And finally we have a view of the PCB (v1.7) installed on top of the Geekworm UPS HAT on a Raspberry Pi Zero W.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed_overview.jpg" width=300>
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed.jpg" width=300>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed_overview.jpg" width=33%>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed.jpg" width=33%>
