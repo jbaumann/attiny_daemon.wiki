@@ -26,7 +26,7 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[Compensating Measurement Errors]]
 
-[[The different Voltage Levels]]
+[[Batteries and the different Voltage Levels]]
 
 [[Hardware Design]]
 
