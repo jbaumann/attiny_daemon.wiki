@@ -25,7 +25,7 @@ Brousant continues to remove a second resistor and adding another cable simply t
 
 The first step is to remove the resistor R1 and solder a cable to the battery voltage. The pin of diode D4 that is oriented towards L2 (or towards the RPi connector) is a very nice possibility. You can also grab the power from either the battery connector (the pins are conveniently marked with plus and minus signs) or can even solder an extension cable for the battery from which you take the battery voltage.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_First_Step_small.jpg" width=600>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_First_Step_small.jpg" width=66%>
 
 The second step is to solder a normal through-hole resistor onto the board. I suggest the you cut the resistor leads to length, fixate the resistor with a short piece of double-sided scotch tape and solder it then. You want one end of the resistor on the pin of diode D2 adjacent to the cable you soldered on diode D4. The other end connects to one of the pads of the resistor R1 that you just removed. The pad you have to use is the one that is oriented towards R14. After you have soldered the resistor you can attach a wire to the resistor lead that is soldered to the pad. 
 
@@ -33,7 +33,7 @@ Additionally, I would suggest that you fixate the cables with double-sided scotc
 
 The following picture shows the result.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_small.jpg" width=600>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_small.jpg" width=66%>
 
 ## Optional - Remove the I2C pull-up resistors
 
@@ -54,5 +54,5 @@ The following picture shows the same modification on another board that I used f
 
 The yellow cable has since been removed and the orange cable been attached to the resistor. I also experimented with heat shrink tubing to get a better isolation, but I do not think it is really necessary. And yes, this board is also in use.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_Too_small.jpg" width=600>
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm_Finished_Too_small.jpg" width=66%>
 
