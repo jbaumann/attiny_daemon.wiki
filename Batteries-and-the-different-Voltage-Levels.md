@@ -25,9 +25,9 @@ We want to restart our RPi as soon as possible, but only when the battery alread
 
 # The Voltage Levels
 The ATTiny Daemon uses the following thresholds to react to different situations (the values can be set in the configuration file):
-* _warn voltage_ - at this battery level the ATTiny Daemon sends a signal to the RPi, asking it to shut down gracefully
-* _shutdown voltage_ - at this battery level the ATTiny Daemon shuts down the Geekworm UPS fully, turning off the power for the RPi (this potentially damages the SD card)
-* _restart voltage_ - at this voltage the RPi is restarted.
+* _warn voltage_ - at this battery level the ATTiny Daemon sends a signal to the RPi, asking it to shut down gracefully (default value 3400).
+* _shutdown voltage_ - at this battery level the ATTiny Daemon shuts down the Geekworm UPS fully, turning off the power for the RPi (default value 3200).
+* _restart voltage_ - at this voltage the RPi is restarted (default value 3900).
 
 If you want to use other threshold values you can without problems change them in the configuration file. This allows for instance to maximize the run time of the RPi at the expense of battery life.
 
