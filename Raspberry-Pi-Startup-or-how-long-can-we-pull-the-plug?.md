@@ -13,9 +13,9 @@ If we are looking at normal boot times then you get to between 15-30s for a full
 To verify these times and to get a better understanding of how you system boots you can use the tool systemd-analyze. It provides a graphical representation of the boot process and can in addition show critical paths.
 
 # Pulling the Plug
-If we want to turn off the power when a RPi has already started to run then we can do this safely only as long as the RPi hasn't started to write to the storage, i.e. as long as the SD card or disk has not been mounted R/W. We can safely assume this to be the case until the kernel has fully started, meaning that we have a safe window for this for the first 2 seconds.
+If we want to turn off the power when an RPi has already started to run then we can do this safely only as long as the RPi hasn't started to write to the storage, i.e. as long as the SD card or disk has not been mounted R/W. We can safely assume this to be the case until the kernel has fully started, meaning that we have a safe window for this for the first 2 seconds.
 
-This means that if the ATTiny can determine in the first 2 seconds after it has started (or has been reset) that the battery is below the shutdown level, then it can safely turn off the full system without the risk of damaging the storage system.
+This means that if the ATTiny can determine in the first 2 seconds after it has started (or has been reset) that the battery is below the shutdown level, and assuming that it has started at the same time as the power has come back, then it can safely turn off the system without the risk of damaging the storage system.
 
 
 
