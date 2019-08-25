@@ -43,10 +43,6 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[Timeout vs. Sleeptime]]
 
-[[The Structure of the Python Daemon]]
-
-[[ATTiny Startup]]
-
 [[The Config File]]
 
 [[Compatibility Checks and Semantic Versioning]]
