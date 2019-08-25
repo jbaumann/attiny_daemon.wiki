@@ -41,9 +41,11 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[Priming the System]]
 
-[[Timeout vs. Sleeptime - aka the communication protocol]]
+[[Timeout vs. Sleeptime]]
 
 [[The Structure of the Python Daemon]]
+
+[[The communication protocol]]
 
 [[ATTiny Startup]]
 
