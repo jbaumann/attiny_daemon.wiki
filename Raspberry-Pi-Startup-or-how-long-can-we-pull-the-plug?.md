@@ -17,5 +17,4 @@ If we want to turn off the power when an RPi has already started to run then we 
 
 This means that if the ATTiny can determine in the first 2 seconds after it has started (or has been reset) that the battery is below the shutdown level, then it can safely turn off the system without the risk of damaging the storage system.
 
-
-
+Since the ATTiny Daemon tries to read the voltages as the first thing after the startup when commencing its normal operation (i.e., the loop()-function) it needs less than a second to determine whether the battery value is below the shutdown level, so it is safe to pull the plug even with a system optimized for a short boot time.
