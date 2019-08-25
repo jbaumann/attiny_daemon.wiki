@@ -45,8 +45,6 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[The Structure of the Python Daemon]]
 
-[[The communication protocol]]
-
 [[ATTiny Startup]]
 
 [[The Config File]]
