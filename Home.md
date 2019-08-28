@@ -9,6 +9,8 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 ### Hardware Topics
 
+[[Power Limitations of the Geekworm UPS HAT]]
+
 [[Programming the ATTiny]]
 
 [[Communication with the User]]
