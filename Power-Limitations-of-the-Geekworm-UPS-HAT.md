@@ -14,6 +14,6 @@ Patrick Van Oosterwijck, who has created a UPS of his own, [tested the chip](htt
 
 # Does this mean that the Geekworm UPS HAT is unusable? 
 
-If you have a system with a large number of peripherals that does number crunching the whole time, then I would not suggest to use this UPS.
-
-But if you have a system that has e.g., one SSD and one other peripheral, runs as a MQTT server with an influxdb, with Bluetooth and WIFI turned off, then in my opinion you have a very good use case for this UPS.
+As always, it depends.
+* If you have a system with a large number of peripherals that does number crunching the whole time, then I would not suggest to use this UPS.
+* But if you have a system that has e.g., one SSD and one other peripheral, runs as an MQTT server with an influxdb, with Bluetooth and WIFI turned off, then in my opinion you have a very good use case for this UPS.
