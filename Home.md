@@ -43,6 +43,8 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[Assembling the ATTiny Hardware]]
 
+[[Connecting the ATTiny Hardware]]
+
 ### Software Topics
 
 [[Installation on the Raspberry Pi]]
