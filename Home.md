@@ -1,5 +1,9 @@
 # Welcome to the ATTiny Daemon Wiki!
 
+On this page you can find detailed instructions that you can follow to build and install the ATTiny_Daemon:
+
+[[Walkthrough: Installing the ATTiny_Daemon]]
+
 The minimum you should read if you want to use the ATTiny Daemon are the following pages:
 - [[Modifying the Geekworm UPS HAT]] - here you learn how to do the hardware modification of the Geekworm UPS Hat
 - [[Programming the ATTiny]] - this text describes how you can compile the firmware on your computer
@@ -36,6 +40,8 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 [[Raspberry Pi Startup or how long can we pull the plug?]]
 
 [[Modifying the Geekworm UPS HAT]]
+
+[[Assembling the ATTiny Hardware]]
 
 ### Software Topics
 
