@@ -3,6 +3,7 @@
 The first step in connecting the ATTiny_Daemon hardware is to plug it into the Raspberry Pi. Here is a picture of the v1.7, but the 1.8 version is essentially the same regarding the connection to the RPi. The v1.8 Shim has an additional hole that allows to screw it down to the UPS using a spacer, so if you use that variant (which I would recommend) than use a spacer and screw the board down.
 
 <img src="/jbaumann/attiny_daemon/blob/master/hardware/v1.7/ATTIny_Daemon_installed.jpg" width=33%>
+<img src="/jbaumann/attiny_daemon/blob/master/hardware/v1.8shim/ATTiny1.8_installed_on_GW_UPS1.jpeg" width=33%>
 
 On this picture you can also see the normal connections needed, the red one being the battery connection powering the ATTiny_Daemon and the orange one being the switch connection that allows the ATTiny_Daemon to switch off the whole system and to reboot the RPi.
 
