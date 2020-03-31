@@ -18,7 +18,7 @@ Name | Designator | Footprint | Quantity | Manufacturer Part
 Header | P2 | HDR-6X1/2.54 | 1 | Header-Female-2.54_1x6
 RPi | H1 | DIP-2X2.54MM-4P | 1 | DS1023-2*2SF11
 0.1u | C1 | RAD-0.1 | 1 | ?
-ATTINY | U1 | DIP-8 | 1 | ATTINY45-20PU
+ATTINY | U1 | DIP-8 | 1 | ATTINY85-20PU
 Jumper | P1 | HDR-3X1/2.54 | 1 | Header-Female-2.54_1x3
 LED-3MM | LED1 | LED-3MM/2.54 | 1 | 204-10SURD/S530-A3
 
