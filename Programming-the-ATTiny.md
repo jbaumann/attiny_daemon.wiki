@@ -18,11 +18,11 @@ Most probably the compiled software will work with newer version of the librarie
 - The ATTiny Board definition provided by https://github.com/damellis/attiny hasn‘t been changed since 2016. No release exists, but I do not assume that it will change anytime soon.
 - The USIWire-implementation used is provided by https://github.com/puuu/USIWire, and I use the release 0.2.0.
 
-Interestingly, when I tried the ATTinyCore by https://github.com/SpenceKonde/ATTinyCore, it generated a lot of problems when reading over the I2C. I will follow up on that later, but currently you have to install the above-mentioned board variant and a library instead of the ATTinyCore as an integrated solution. As an interesting side note, the produced firmware was larger and needed more SRAM. Since the current version already is at about 90% of the available flash it might be more prudent to stay with the above solution even if it would be possible to get a running version with the ATTinyCore.
+Interestingly, when I tried the ATTinyCore by https://github.com/SpenceKonde/ATTinyCore, it generated a lot of problems when reading over the I2C. I will follow up on that later, but currently you have to install the above-mentioned board variant and a library instead of the ATTinyCore as an integrated solution. As an interesting side note, the produced firmware was larger and needed more SRAM.
 
 # Compiling the Code
 
-Download all the files in the firmware subdirectory and open the corresponding directory in your Arduino IDE. Now change the target to „ATTiny 25/45/85“, change the processor to „ATTiny45“, and choose „8MHz(internal)“ as the processor frequency. Hit the compile button and the result should be a firmware that needs around 93-94% of the available flash and 36% of the SRAM (we need to leave some space here because we use a lot of function calls and local variables).
+Download all the files in the firmware subdirectory and open the corresponding directory in your Arduino IDE. Now change the target to „ATTiny 25/45/85“, change the processor to „ATTiny85“, and choose „8MHz(internal)“ as the processor frequency. Hit the compile button and the result should be a firmware you can flash to the ATTiny in the next step.
 
 In the main file ATTiny_Daemon.ino there are a number of variables that are pre-initialized with sensible values. These can be changed, but I would advise against it, because they are safe for the first start and can later be changed without problems from the Raspberry. Most of these will be written to the EEPROM on the first start to survive resets of the ATTiny.
 
@@ -40,8 +40,10 @@ Now, without connecting your board to the Raspberry, simply provide 3.3-5V to us
 
 # Installing the Hardware
 
-The PCB has to be installed on pins 3, 4, 5, 6 with the ATTiny oriented inwards (i.e., hovering above the RPi). This means two pins are left of our four-pin female header. Please be careful to select the correct placement and verify it again before connecting the system to power.
+The version 1.7 of the PCB has to be installed on pins 3, 4, 5, 6 with the ATTiny oriented inwards (i.e., hovering above the RPi). This means two pins are left of our four-pin female header. Please be careful to select the correct placement and verify it again before connecting the system to power.
 
-Having said that, there shouldn‘t be a problem if the connector is placed one row to the left or right of the correct position, or even if it is plugged in on the wrong end of the header. The only way I see (without practical tests) to possibly destroy something is by installing the board facing outwards. But you won‘t do that, won‘t you?
+There shouldn‘t be a problem if the connector is placed one row to the left or right of the correct position, or even if it is plugged in on the wrong end of the header. The only way I see (without practical tests) to possibly destroy something is by installing the board facing outwards. But you won‘t do that, won‘t you?
+
+The version 1.8 of the PCB is simply installed on the first 3 columns of the header (i.e. pins 1-6). We do not need the outermost pins, but use them for additional stability. Additionally the probability of connecting the PCB to the header the wrong way is even lower than before.
 
 Ok, and now check the placement of the board again.
