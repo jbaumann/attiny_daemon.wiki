@@ -38,7 +38,7 @@ another file with an arbitrary path can be provided as a config file.
 | temperature coefficient | 1000 | This is the coefficient used as a factor with which the temperature measurement is multiplied (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
 | temperature constant | -270 | This is the constant added to the temperature measurement after the multiplication (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
 | i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally. |
-| reset configuration | 0 | This value configures how the ATTiny daemon tries to reset the system. |
+| reset configuration | 0 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 0: Reset using a voltage level change (pulling the line low turns off the UPS)<br>Bit 0 = 1: Reset by „pressing“ a switch twice (pulling the line down for the reset pulse lenght turns the switch once)<br> Bit 1 = 0: Do not check external voltage (external voltage is _not_ connected to RPi Vcc)<br>Bit 1 = 1: Check external voltage: (external voltage is connected to RPi Vcc)<br>Recommended for Geekworm UPS1 is the value 0, for the Geekworm UPS2 the value 3 (including connecting the EXT_V pin to the RPi Vcc via the jumper)  |
 | reset pulse length | 200\|4000 | This is the length of the pulse used to execute the reset (200ms if the reset is induced by a voltage level change, 4000ms if a switch has to be pressed)|
 | switch recovery delay| 500 | This is the time in ms to wait before „pressing“ the switch again (only used when in switch mode)|
 
