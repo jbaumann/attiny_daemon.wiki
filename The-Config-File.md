@@ -38,6 +38,9 @@ another file with an arbitrary path can be provided as a config file.
 | temperature coefficient | 1000 | This is the coefficient used as a factor with which the temperature measurement is multiplied (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
 | temperature constant | -270 | This is the constant added to the temperature measurement after the multiplication (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
 | i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally. |
+| reset configuration | 0 | This value configures how the ATTiny daemon tries to reset the system. |
+| reset pulse length | 200\|4000 | This is the length of the pulse used to execute the reset (200ms if the reset is induced by a voltage level change, 4000ms if a switch has to be pressed)|
+| switch recovery delay| 500 | This is the time in ms to wait before „pressing“ the switch again (only used when in switch mode)|
 
 # Comments
 The difference between timeout and sleeptime (in the default configuration 40 seconds) should allow the RPi to fully reboot. If the time is not sufficient, then the ATTiny Daemon might reset the system just before it comes online again.
