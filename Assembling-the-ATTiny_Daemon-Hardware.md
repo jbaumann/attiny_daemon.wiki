@@ -100,6 +100,6 @@ The last step is soldering the connector to the RPi, for which I used 2 female 3
 
 ## Finishing Touch
 
-Now you are done. But in a final, optional step you could clean the bottom side of the PCB with some alcohol, to get rid of the flux residue. This is good, because flux and flux residue can be quite corrosive and, over the years, can damage your board in ways that can be quite problematic to find. But it is also good because it allows you to visually inspect your board and examine every solder joint in detail to decide whether it should be reworked.
+Now you are done. But in a final, optional step you could clean the bottom side of the PCB with some alcohol to get rid of the flux residue. This is good, because flux and flux residue can be quite corrosive and, over the years, can damage your board in ways that can be quite problematic to find. But it is also good because it allows you to visually inspect your board and examine every solder joint in detail to decide whether it should be reworked.
 
 Congratulations.
