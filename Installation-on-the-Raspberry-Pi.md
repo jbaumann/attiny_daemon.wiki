@@ -45,7 +45,7 @@ Put the daemon files into a directory. The unit file references **/opt/attiny_da
 6. Copy, as superuser, the service file to **/etc/systemd/system/**: `sudo cp attiny_daemon.service /etc/systemd/system/`
 7. Enable the service: `sudo systemctl enable attiny_daemon`
 8. Check the result: `sudo systemctl status attiny_daemon` 
-9. Start the service: `sudo systemctl start attiny_daemon
+9. Start the service: `sudo systemctl start attiny_daemon`
 10. Check the log for irregularities: `journalctl -r -u attiny_daemon`
 11. Every **sleeptime** seconds the daemon should write a log entry
 
