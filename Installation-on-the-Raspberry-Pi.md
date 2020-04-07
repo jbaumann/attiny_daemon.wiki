@@ -23,9 +23,11 @@ pi@raspberrypi:~ $ i2cdetect -y 1
 
 ## Python
 
-The daemon is written in Python 3. Even though Python 2 is still used very often it is deprecated and support for it will stop soon (at the beginning of 2020). 
+The daemon is written in Python 3. Even though Python 2 is still used very often, it is deprecated and support for it will stop soon (at the beginning of 2020). 
 
-A modern Raspbian installation should have all necessary Python 3 packages, so there should be no need to install additional packages.
+A modern Raspbian installation should have all necessary Python 3 packages, so there should be no need to install additional packages. Sometimes the SMBus-module is missing, though. In that case the following command will install it:
+
+`sudo apt install python3-smbus`
 
 # Installation as a Daemon
 
