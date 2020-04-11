@@ -15,7 +15,7 @@ Some of the hardware features are:
 
 The problem is that when the switch is on, then it can turn everything off automatically but cannot turn it on again. After having experimented with it quite a lot I decided to leave it in the off-position and ignore it for the ATTiny Daemon.
 
-Now, in accordance with the history of the ATTiny Daemon we will call the button S1 "the switch" that turns the UPS on and off. I know (since we have another switch on the board), but that way is the most generic way to call it and furthermore, it will be connected to the pin on the PCB labeled SW (for switch).
+Now, in accordance with the history of the ATTiny Daemon we will call the button S1 "the switch" that turns the UPS on and off. I know this might sound strange (since we have another switch on the board), but that way is the most generic way to call it and furthermore, it will be connected to the pin on the PCB labeled SW (for switch).
 
 # The Problem
 
