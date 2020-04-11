@@ -1,4 +1,4 @@
-# The UPS2
+# The Geekworm UPS 2
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Top_Full_Unmodified.jpeg" height=400px><img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Unmodified.jpeg" height=400px>
 
