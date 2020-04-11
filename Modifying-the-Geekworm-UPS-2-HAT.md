@@ -37,19 +37,27 @@ First of all, the modifications are only minimal, and are in no way comparable t
 
 ## The Charge Current Modification
 
-To reduce the charge current we have to remove the solder bridge from CC2 and add a solder bridge to CC1. The pictures show the different steps and it should be no problem to do this with a normal soldering iron.
+To reduce the charge current we have to remove the solder bridge from CC2 and add a solder bridge to CC1. The pictures show the different steps and it should be no problem to do this with a normal soldering iron (see above picture of the bottom before we start the modification, the important area is marked in green with the label "charge current").
 
 Use solder wick to remove the solder from CC2. I like to use additional flux from a flux pen to make the removal easier, but this is not necessary.
 
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_CC2_Unconnected.jpeg" width=50%>
+
 Add a bit of solder first to one of the pads of CC1, then to the other. Now add flux, heat both pads and add solder until the solder bridge is established.
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_CC1_POFF6_Connected2.jpeg" width=50%>
 
 ## Adding the Switch Cable
 
 Cut an orange Dupont cable to length and solder it to the pin named "Switch" in the full picture. The detail picture shows that it is the pad further from the border. To make the soldering easier you can add a bit of solder to this pad before soldering the Dupont cable to it.
 
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Switch_Cable.jpeg" width=50%><img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_Switch_Cable.jpeg" width=50%>
+
 ## Adding the Power Cable
 
 Add a bit of solder to the battery connector pad (labeled VBat in the full picture). Cut a red Dupont cable to length and solder it to this pad.
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Switch_VCC_Cable.jpeg" width=50%>
 
 # Summary
 
