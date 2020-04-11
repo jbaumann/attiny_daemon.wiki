@@ -21,15 +21,32 @@ Now, in accordance with the history of the ATTiny Daemon we will call the button
 
 With these properties the Geekworm UPS2 sounds like the perfect basis for our ATTiny Daemon. There is a small problem though.
 
-When I experimented with it and with different Raspberry Pis (from a ZeroW to a RPi4) I saw that quite often the power LED of the Raspberry would turn off for a second or two and then come back on. I did not observe a reset or other problem, but I have read of such problems. I used the original RPi4 PSU that provides 3A, which should definitely be enough to power a RPi3 and the PSU. When I tried to measure the voltage during changes in the primary power it became clear that the UPS2 consumes a lot of current during the startup, even if the battery is fully charged. This in turn leads to an undervoltage, and my assumption is that even though the UPS has switched to primary power for the RPi, the primary power (the 3A PSU) cannot provide this current without a voltage drop.
+When I experimented with it and with different Raspberry Pis (from a ZeroW to a RPi4) I saw that quite often the power LED of the Raspberry would turn off for a second or two and then come back on. I did not observe a reset or other problem, but I have read of such problems. I used the original RPi4 PSU that provides 3A, which should definitely be enough to power a RPi3 and the PSU. When I tried to measure the voltage during changes in the primary power it became clear that the UPS2 consumes a lot of current during the startup, even if the battery is fully charged. 
+
+If you look at the following Oscilloscope graph you can see that the voltage drop is substantial:
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/oscilloscope/Turn_On_When_Charged_2A_full_bandwidth.png" width=50%>
+
+We can see that with 2A the drop is substantial.
+
+Interestingly removing the primary power is handled very gracefully and the drop is within the specification for USB voltage:
+
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/oscilloscope/Turn_Off_When_Charged_2A_full_bandwidth.png" width=50%>
+
+I know that normally this type of measurement is only done with 20MHz bandwidth, but I was interested in everything that was happening. And we can see that the noise is unproblematic and quite acceptable
+
+
+My assumption is that when the UPS has just switched to primary power for the RPi and turned on charging the battery, this is done with the full current, thus taking away 2A while the RPi tries to get 2A of its own. The 3A PSU that I use cannot provide this current without a voltage drop. 
 
 To test this hypothesis, I changed the configuration for the charge current to 1A (CC1 closed, CC2 open), and lo and behold, the voltage drop was gone and the RPi no longer turned off its power LED.
 
-At one point in the future I will have to test the other current configurations with my Lab PSU to see what happens when I provide more current, but I have tested the 1A configuration with the Pi ZeroW, the Pi3, Pi3B and the Pi4. So I'm pretty confident that changing the configuration to a charge current of 1A is a solution to the undervoltage problem with "normal" PSUs.
+At one point in the future I will have to test the other configurations for the charge current with my Lab PSU to see what happens when I provide more current, but I have tested the 1A configuration with the Pi ZeroW, the Pi3, Pi3B and the Pi4. So I'm pretty confident that changing the configuration to a charge current of 1A is a solution to the undervoltage problem with "normal" PSUs.
 
 # The Verdict
 
 I really like this new version, the Geekworm UPS2, the modifications needed are minimal and I currently use it for my essential Raspberry Pi servers. So, in my eyes a big thumbs-up.
+
+One point is especially important with the Geekworm UPS2: You really need to use a battery with at least 2.500mAh (to provide the maximum needed amperage). You need this even if you want to provide power for only a short time. Many LiIon batteries can provide around 2C current, meaning 2 times their capacity as current i.e., max 5A for a 2.500mAh cell. And with this high current the battery ages very fast. So the larger the better for the longevity of the battery.
 
 # The Modification
 
