@@ -33,8 +33,7 @@ Interestingly removing the primary power is handled very gracefully and the drop
 
 <img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/oscilloscope/Turn_Off_When_Charged_2A_full_bandwidth.png" width=50%>
 
-I know that normally this type of measurement is only done with 20MHz bandwidth, but I was interested in everything that was happening. And we can see that the noise is unproblematic and quite acceptable
-
+I know that normally this type of measurement is only done with 20MHz bandwidth, but I was interested in everything that was happening. And we can see that the noise is unproblematic and quite acceptable.
 
 My assumption is that when the UPS has just switched to primary power for the RPi and turned on charging the battery, this is done with the full current, thus taking away 2A while the RPi tries to get 2A of its own. The 3A PSU that I use cannot provide this current without a voltage drop. 
 
