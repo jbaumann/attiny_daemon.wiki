@@ -9,7 +9,7 @@ So let us walk through the whole process step by step.
 2. Modify the UPS hardware if necessary
 
 * The Geekworm UPS 1: [[Modifying the Geekworm UPS HAT]]
-* The Geekworm UPS 2: Coming soon
+* The Geekworm UPS 2: [[Modifying the Geekworm UPS 2 HAT]]
 * Others might be even simpler and will be added over time
 
 3. Program the ATTiny: [[Programming the ATTiny]]
