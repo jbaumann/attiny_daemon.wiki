@@ -40,7 +40,7 @@ another file with an arbitrary path can be provided as a config file.
 | i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally. |
 | reset configuration | 0\|3 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 0: Reset using a voltage level change (pulling the line low turns off the UPS)<br>Bit 0 = 1: Reset by „pressing“ a switch twice (pulling the line down for the reset pulse lenght turns the switch once)<br> Bit 1 = 0: Do not check external voltage (external voltage is _not_ connected to RPi Vcc)<br>Bit 1 = 1: Check external voltage: (external voltage is connected to RPi Vcc)<br>Recommended for Geekworm UPS1 is the value 0, for the Geekworm UPS2 the value 3 (including connecting the EXT_V pin to the RPi Vcc via the jumper) <br>(since v2.4)  |
 | reset pulse length | 200\|4000 | This is the length of the pulse used to execute the reset (200ms if the reset is induced by a voltage level change, 4000ms if a switch has to be pressed) <br>(since v2.4) |
-| switch recovery delay | 500 | This is the time in ms to wait before „pressing“ the switch again (only used when in switch mode)<br>(since v2.4)|
+| switch recovery delay | 1000 | This is the time in ms to wait before „pressing“ the switch again (only used when in switch mode)<br>(since v2.4)|
 
 # Comments
 The difference between timeout and sleeptime (in the default configuration 40 seconds) should allow the RPi to fully reboot. If the time is not sufficient, then the ATTiny Daemon might reset the system just before it comes online again.
