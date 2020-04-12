@@ -14,14 +14,16 @@ So let us walk through the whole process step by step.
 
 3. Program the ATTiny: [[Programming the ATTiny]]
 
-4. Install the hardware: [[Connecting the ATTiny_Daemon Hardware]]
+4. Think about Brown-out detection: - [[Brown Out Detection]]
 
-5. Install the daemon that controls the system on the Raspberry Pi: [[Installation on the Raspberry Pi]]
+5. Install the hardware: [[Connecting the ATTiny_Daemon Hardware]]
 
-6. Understand and adapt the config file for the daemon: [[The Config File]]
+6. Install the daemon that controls the system on the Raspberry Pi: [[Installation on the Raspberry Pi]]
 
-7. Understand the system: [[Power Limitations of the Geekworm UPS HAT]], [[Energy consumption]], [[Using the Switch pin]], [[The combined button/LED pin]], [[The Ext_V pin and its uses]], [[Measuring the Temperature]], [[Compensating Measurement Errors]], [[Batteries and the different Voltage Levels]], [[Timeout vs. Sleeptime]]
+7. Understand and adapt the config file for the daemon: [[The Config File]]
 
-8. Turn on the full functionality of the system: [[Priming the System]]
+8. Understand the system: [[Power Limitations of the Geekworm UPS HAT]], [[Energy consumption]], [[Using the Switch pin]], [[The combined button/LED pin]], [[The Ext_V pin and its uses]], [[Measuring the Temperature]], [[Compensating Measurement Errors]], [[Batteries and the different Voltage Levels]], [[Timeout vs. Sleeptime]]
 
-9. (Optional) Read the rest of the Wiki for additional information.
+9. Turn on the full functionality of the system: [[Priming the System]]
+
+10. (Optional) Read the rest of the Wiki for additional information.
