@@ -8,6 +8,7 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 - [[Modifying the Geekworm UPS 2 HAT]] - here you learn how to do the hardware modification of the Geekworm UPS 2 Hat
 - [[Modifying the Geekworm UPS HAT]] - here you learn how to do the hardware modification of the older Geekworm UPS Hat
 - [[Programming the ATTiny]] - this text describes how you can compile the firmware on your computer
+- [[Brown-Out Detection]] - this text describes brown-out detection and how you can enable it in the ATTiny
 - [[Installation on the Raspberry Pi]] - installing a daemon on Linux is no problem, but this text describes it anyways.
 - [[Priming the System]] - When you are ready to turn on the main functionality of the ATTiny Daemon read this short text.
 - [[The Config File]] - if you want to adapt the configuration of the ATTiny Daemon to your specific needs, here are the options.
