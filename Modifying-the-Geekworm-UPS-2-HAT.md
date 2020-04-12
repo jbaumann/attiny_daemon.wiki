@@ -82,3 +82,14 @@ The modification needed is so minimal that it is hardly a modification at all. T
 * Add solder bridge CC1
 * solder an orange Dupont cable to the switch pin shown in the picture.
 * solder a red Dupont cable to the battery pad marked VBat.
+
+## Reset Configuration for the Geekworm UPS 2
+
+For the modified Geekworm UPS 2 we need to „press“ the switch for 4 seconds, once to turn the UPS off, and a second time to turn it on again. Depending on whether you used the jumper on the ATTiny Daemon PCB to connect the ATTiny to the RPi’s 5V power you additionally let the system check the voltage (this is highly recommended). The config file entries for this are:
+
+| Option Name | Default | Comment |
+| :--- | :---: | :--- |
+| reset configuration | 1\|3 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 1: Reset by „pressing“ a switch twice (pulling the line down for the reset pulse lenght turns the switch once)<br> Bit 1 = 0: Do not check external voltage (external voltage is _not_ connected to RPi Vcc)<br>Bit 1 = 1: Check external voltage: (external voltage is connected to RPi Vcc)<br>Recommended for Geekworm UPS2 is the value 3 (including connecting the EXT_V pin to the RPi Vcc via the jumper) |
+| reset pulse length | 4000 | This is the length of the pulse used to execute the reset (4000ms Since the switch has to be pressed) |
+| switch recovery delay | 1000 | This is the time in ms to wait before „pressing“ the switch again (needed since we are in switch mode)|
+
