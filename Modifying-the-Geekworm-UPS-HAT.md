@@ -57,7 +57,7 @@ For the modified Geekworm UPS we need a short voltage drop of 200ms on the switc
 | :--- | :---: | :--- |
 | reset configuration | 0 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 0: Reset using a voltage level change (pulling the line low turns off the UPS) |
 | reset pulse length | 200 | This is the length of the pulse used to execute the reset (200ms since the reset is induced by a voltage level change) |
-| switch recovery delay | 1000 | This entry is not used with a reset configuration value 0 |
+| switch recovery delay | 200 | This is the time in ms to wait before consecutive actions i.e., changing the voltage to high again in low voltage mode|
 
 ## Additional footage (or Deleted Scenes)
 The following picture shows the same modification on another board that I used for my first experiments to understand what happens under the hood. And you can see that I experimented quite a lot...
