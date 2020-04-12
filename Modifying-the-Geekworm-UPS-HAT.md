@@ -49,6 +49,16 @@ The modification of the Geekworm UPS HAT is very simple and provides the functio
 - Solder a 150K resistor onto the board as shown
 - Solder an orange cable to the resistor lead as shown (switch connection)
 
+## Reset Configuration for the Geekworm UPS
+
+For the modified Geekworm UPS we need a short voltage drop of 200ms on the switch output. The config file entries for this are:
+
+| Option Name | Default | Comment |
+| :--- | :---: | :--- |
+| reset configuration | 0 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 0: Reset using a voltage level change (pulling the line low turns off the UPS) |
+| reset pulse length | 200 | This is the length of the pulse used to execute the reset (200ms since the reset is induced by a voltage level change) |
+| switch recovery delay | 1000 | This entry is not used with a reset configuration value 0 |
+
 ## Additional footage (or Deleted Scenes)
 The following picture shows the same modification on another board that I used for my first experiments to understand what happens under the hood. And you can see that I experimented quite a lot...
 
