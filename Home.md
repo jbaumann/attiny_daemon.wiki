@@ -2,7 +2,7 @@
 
 On this page you can find detailed instructions that you can follow to build and install the ATTiny_Daemon:
 
-[[Walkthrough: Installing the ATTiny_Daemon]]
+[[Walkthrough: Installing the ATTiny_Daemon in 10 Easy Steps]]
 
 The minimum you should read if you want to use the ATTiny Daemon are the following pages:
 - [[Modifying the Geekworm UPS 2 HAT]] - here you learn how to do the hardware modification of the Geekworm UPS 2 Hat
