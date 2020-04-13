@@ -16,4 +16,4 @@ I did quite a few experiments and the best way to disable the brown-out detectio
 
 # Burning the fuses
 
-To burn the fuses follow the instructions in [[Burning the Fuses]].
+To actually burn the fuses follow the instructions in [[Burning the Fuses]].
