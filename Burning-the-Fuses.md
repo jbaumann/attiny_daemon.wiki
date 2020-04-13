@@ -33,8 +33,41 @@ The Fusecalculator linked above gives not only the correct fuse values but the p
 
 We simply add these after the general part of the avrdude command and can now program the fuses on the command line with the following command:
 
-`Applications/Arduino.app/Contents/Java/hardware/tools/avr/bin/avrdude -C/Applications/Arduino.app/Contents/Java/hardware/tools/avr/etc/avrdude.conf -v -pattiny85 -cusbasp -Pusb -B3 -U lfuse:w:0xe2:m -U hfuse:w:0xdd:m -U efuse:w:0xff:m `
+```
+Applications/Arduino.app/Contents/Java/hardware/tools/avr/bin/avrdude            \
+-C/Applications/Arduino.app/Contents/Java/hardware/tools/avr/etc/avrdude.conf    \
+-v -pattiny85 -cusbasp -Pusb -B3                                                 \
+-U lfuse:w:0xe2:m -U hfuse:w:0xdd:m -U efuse:w:0xff:m
+```
 
 Remember, you probably have to change the paths to executable and configuration file.
 
 In principle writing the fuses should not interfere with the firmware you have already flashed, but time and again I had some problems with it and so I simply always flash the firmware again whenever I have changed the fuses.
+
+# Burn Fuses with the ArduinoIDE
+
+The ArduinoIDE can burn fuses as well, but only those that are hidden beneath menu items. If, for instance, you choose "Tools->Clock: Internal 1MHz" or "Tools->Clock: External 20MHz", this in fact leads to the ArduinoIDE using preconfigured entries for the fuses that are then burned whenever you choose the menu item "Tools->Burn Bootloader".
+
+When you installed the board definitions for the ATTiny, these entries were installed as well as part of the package. By editing the file boards.txt you can change these entries and add you own.
+
+## Finding the Configuration File
+
+First of all you need to find the location of your Arduino config files. Open the Preferences page and look for the location of the Preferences file `preferences.txt`. This is the base directory under which all board definitions etc. are stored. The ATTiny board definitions that we installed earlier can be found under `packages/attiny/hardware/avr/1.0.2/`. Here the file `boards.txt` can be found; it contains all the board and menu definitions. 
+
+## Adding our own Fuse Set
+
+If you examine the structure of the menu definitions, you can see that it is very logical and straightforward. We are adding the following menu item definition (I put it directly below the `internal8` definition):
+
+```
+ATtinyX5.menu.clock.internal8bod=Internal 8 MHz BOD 2.7V
+ATtinyX5.menu.clock.internal8bod.bootloader.low_fuses=0xe2
+ATtinyX5.menu.clock.internal8bod.bootloader.high_fuses=0xda
+ATtinyX5.menu.clock.internal8bod.bootloader.extended_fuses=0xff
+ATtinyX5.menu.clock.internal8bod.build.f_cpu=8000000L
+```
+
+If you look at the definitions for the fuses you see that the values are the exact values we calculated above. Save the file and restart your ArduinoIDE.
+
+## Burning the Fuses
+
+You should now see a new menu item "Tools->Internal 8 MHz BOD 2.7V". Select it, choose "Tools->Burn Bootloader" and watch the ArduinoIDE burn the correct fuses.
