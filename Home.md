@@ -49,6 +49,8 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[Brown-Out Detection]]
 
+[[LED Signals]]
+
 ### Software Topics
 
 [[Installation on the Raspberry Pi]]
