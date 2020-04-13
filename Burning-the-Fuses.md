@@ -66,7 +66,9 @@ ATtinyX5.menu.clock.internal8bod.bootloader.extended_fuses=0xff
 ATtinyX5.menu.clock.internal8bod.build.f_cpu=8000000L
 ```
 
-If you look at the definitions for the fuses you see that the values are the exact values we calculated above. Save the file and restart your ArduinoIDE.
+If you look at the definitions for the fuses you see that the values are the exact values we calculated above. The last line defines the clock frequency assumed at compilation time for routines like delay(), millis() or micros() among others. It is very important to have this definition and have the correct value for it.
+
+Save the file and restart your ArduinoIDE.
 
 ## Burning the Fuses
 
