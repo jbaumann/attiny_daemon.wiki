@@ -14,7 +14,7 @@ So let us walk through the whole process step by step.
 
 3. Program the ATTiny: [[Programming the ATTiny]]
 
-4. Think about Brown-out detection: - [[Brown Out Detection]]
+4. (Optional) Burn the Fuses of the ATTiny: [[Burning the Fuses]]
 
 5. Install the hardware: [[Connecting the ATTiny_Daemon Hardware]]
 
