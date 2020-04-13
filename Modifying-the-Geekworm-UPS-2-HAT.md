@@ -5,6 +5,7 @@
 The PCB(see pictures above, first top, then bottom view) is very nicely done, with a lot of small details that show that a lot of thought has gone into the design.
 Some of the hardware features are:
 - USB-C and Micro USB connector
+- The system is specified for 3A constant output. I would take that with a grain of salt, but I have a Raspberry Pi4 running successfully off it (without Video output, no Bluetooth, no WLAN).
 - Solder pads for the battery, allowing to connect not only through the connector but by solderings cables to the pads as well. We will be using these to connect the ATTiny_Daemon to the battery
 - Through-hole connection to the 5V output of the UPS, allowing to connect additional devices directly.
 - Solder bridges allowing to change the physical pin to which SDA And SCL are connected. This also allows to fully disconnect the I2C if needed.
@@ -14,7 +15,7 @@ Some of the hardware features are:
 * The charging chip is a modern MPS-MP2632 that is optimized for LiIon-batteries.
 * The battery is always charged as needed when primary power is attached 
 
-The problem is that when the switch is on, then it can turn everything off automatically but cannot turn it on again. Furthermore, when the switch is on and the system has shut off then the button cannot turn it back on again. After having experimented with it quite a lot I decided to leave it in the off-position and ignore it for the ATTiny Daemon.
+The problem is that when the switch is on, then it can turn everything off automatically but cannot turn it on again, and I could not get it to turn on automatically whatever I tried. Furthermore, when the switch is on and the system has shut off then the button cannot turn it back on again. After having experimented with it quite a lot I decided to leave it in the off-position and ignore it for the ATTiny Daemon.
 
 Now, in accordance with the history of the ATTiny Daemon we will call the button S1 "the switch" that turns the UPS on and off. I know this might sound strange (since we have another switch on the board), but that way is the most generic way to call it and furthermore, it will be connected to the pin on the PCB labeled SW (for switch).
 
