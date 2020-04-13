@@ -4,6 +4,7 @@
 
 The PCB(see pictures above, first top, then bottom view) is very nicely done, with a lot of small details that show that a lot of thought has gone into the design.
 Some of the hardware features are:
+- USB-C and Micro USB connector
 - Solder pads for the battery, allowing to connect not only through the connector but by solderings cables to the pads as well. We will be using these to connect the ATTiny_Daemon to the battery
 - Through-hole connection to the 5V output of the UPS, allowing to connect additional devices directly.
 - Solder bridges allowing to change the physical pin to which SDA And SCL are connected. This also allows to fully disconnect the I2C if needed.
@@ -13,9 +14,15 @@ Some of the hardware features are:
 * The charging chip is a modern MPS-MP2632 that is optimized for LiIon-batteries.
 * The battery is always charged as needed when primary power is attached 
 
-The problem is that when the switch is on, then it can turn everything off automatically but cannot turn it on again. After having experimented with it quite a lot I decided to leave it in the off-position and ignore it for the ATTiny Daemon.
+The problem is that when the switch is on, then it can turn everything off automatically but cannot turn it on again. Furthermore, when the switch is on and the system has shut off then the button cannot turn it back on again. After having experimented with it quite a lot I decided to leave it in the off-position and ignore it for the ATTiny Daemon.
 
 Now, in accordance with the history of the ATTiny Daemon we will call the button S1 "the switch" that turns the UPS on and off. I know this might sound strange (since we have another switch on the board), but that way is the most generic way to call it and furthermore, it will be connected to the pin on the PCB labeled SW (for switch).
+
+# Disclaimer
+
+I got two of the devices from Geekworm free of charge for my experiments. A big thank you to Geekworm for that. And additionally, the constant help of the designer of the board, Garrett from Geekworm was invaluable in understanding the functionality of the device.
+
+Since then, I bought additional boards, and I do not think that my opinion has been influenced in any way (ymmv)...
 
 # The Problem
 
