@@ -15,7 +15,7 @@ To burn the fuses you use the program avrdude that is part of the ArduinoIDE. Sa
 On my Macbook, with the ArduinoIDE 1.8.12, avrdude can be found under
 `Applications/Arduino.app/Contents/Java/hardware/tools/avr/bin/avrdude`
 
-and the configuration file (given following the parameter `-C`) under
+and the configuration file under
 
 `/Applications/Arduino.app/Contents/Java/hardware/tools/avr/etc/avrdude.conf`
 
