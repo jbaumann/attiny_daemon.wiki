@@ -12,7 +12,7 @@ So, we actually can get the best of both worlds, the brown-out detection when th
 
 # Implementation
 
-I did quite a few experiments and the best way to disable the brown-out detection was to add a single macro call to one of the libraries that we are using already, `sleep_bod_disable()`, that inserts assembler code to disable the brown-out detection.
+I did quite a few experiments and the best way to disable the brown-out detection was to add a single macro call to one of the libraries that we are using already, `sleep_bod_disable()`, that inserts assembler code to disable the brown-out detection just before going to sleep.
 
 # Burning the fuses
 
