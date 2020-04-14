@@ -4,4 +4,4 @@ But even without priming you get access to the measured voltages and the button 
 
 # Important Caveat
 
-Before actually priming the system the battery should be charged well above the `warn voltage` (around 0.2V higher should be safe).
+Before actually priming the system the battery should be charged well above the `warn voltage` (around 0.2V higher should be safe). This ensures that the internal state machine is perfectly adjusted to the real situation.
