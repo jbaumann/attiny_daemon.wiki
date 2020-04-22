@@ -26,7 +26,7 @@ This is mostly self-explaining, but there are a few minor things worth mentionin
 
 The 1N4148 is only one example of a diode you can use, a 1N4001-1N4007 is equally good if you have it lying around (the different forward voltage will be compensated by the configuration of the ATTiny_Daemon). 
 
-The value of the resistors R2 and R3 is not critical either, as long as they are pretty high(they are used as a voltage divider, which means that they are dissipating the power running through them as heat. With 200K we have around 125uW, which is acceptable. You can use higher values without any disadvantages as well. You can even choose an asymmetric voltage divider (if you do not have 2 resistors of the same resistance) and we can compensate for this in the configuration as well.
+The value of the resistors R2 and R3 is not critical either, as long as they are pretty high(they are used as a voltage divider, which means that they are dissipating the power running through them as heat. With a sum of 200K we have around 88uW, which is acceptable. The ATTiny-Datasheet gives a maximum value of 100K for a series resistor to the ADC in chapter 17.8 (see graphics), which is why we have this value for R2 and R3. You can even choose an asymmetric voltage divider (if you do not have 2 resistors of the same resistance) and we can compensate for this in the configuration as well.
 
 RPi is a female header that in the case of the shim variant has to be at least 2x2, but nicer is 3x2 to give it a bit of additional stability.
 
