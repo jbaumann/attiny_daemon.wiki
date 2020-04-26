@@ -61,7 +61,7 @@ If you examine the structure of the menu definitions, you can see that it is ver
 ```
 ATtinyX5.menu.clock.internal8bod=Internal 8 MHz BOD 2.7V
 ATtinyX5.menu.clock.internal8bod.bootloader.low_fuses=0xe2
-ATtinyX5.menu.clock.internal8bod.bootloader.high_fuses=0xda
+ATtinyX5.menu.clock.internal8bod.bootloader.high_fuses=0xdd
 ATtinyX5.menu.clock.internal8bod.bootloader.extended_fuses=0xff
 ATtinyX5.menu.clock.internal8bod.build.f_cpu=8000000L
 ```
