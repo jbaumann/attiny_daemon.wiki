@@ -2,9 +2,9 @@
 
 To calculate the exact values for the different fuses (low fuse, high fuse and extended fuse) we could study the documentation and calculate the bits that way (I originally did that). But we can also find a number of fuse calculators online, and the one on which I’ve come to rely on in the meantime is the [Engbedded Fusecalculator](http://www.engbedded.com/fusecalc/).
 
-Using this fuse calculator we start with the default values for the ATTiny85, turn off CKDIV8 (we need 8MHz, not the 1 MHz default factory setting), and choose 2,7V for the brownout-detection setting (BODLEVEL 101). The other values should be kept at their default settings, including the fuses for the startup time (6/14CK+64ms) to guarantee that the bandgap reference needed for the brownout-detection is up and running before the processor actually starts up.
+Using this fuse calculator we start with the default values for the ATTiny85, turn off CKDIV8 (we need 8MHz, not the 1 MHz default factory setting), and choose 2,7V for the brownout-detection setting (BODLEVEL 101). The startup time should be set to 6/14CK (SUT 00) according to the datasheet table 6-7 on p.28, since the brown-out detection introduces its own delay on startup to restart the bandgap reference.
 
-This leads to the fuse values `0xE2`, `0xDD` and `0xFF` for low, high and extended fuse shown in the lower part of the web page.
+This leads to the fuse values `0xC2`, `0xDD` and `0xFF` for low, high and extended fuse shown in the lower part of the web page.
 
 # Burn Fuses with AVRDude
 
@@ -29,7 +29,7 @@ Now avrdude knows how to communicate with our chip and which chip to expect.
 
 ## The avrdude command, programming the fuses
 
-The Fusecalculator linked above gives not only the correct fuse values but the parameters for avrdude as well, and we only have to copy them: `-U lfuse:w:0xe2:m -U hfuse:w:0xdd:m -U efuse:w:0xff:m`
+The Fusecalculator linked above gives not only the correct fuse values but the parameters for avrdude as well, and we only have to copy them: `-U lfuse:w:0xc2:m -U hfuse:w:0xdd:m -U efuse:w:0xff:m`
 
 We simply add these after the general part of the avrdude command and can now program the fuses on the command line with the following command:
 
@@ -37,7 +37,7 @@ We simply add these after the general part of the avrdude command and can now pr
 Applications/Arduino.app/Contents/Java/hardware/tools/avr/bin/avrdude            \
 -C/Applications/Arduino.app/Contents/Java/hardware/tools/avr/etc/avrdude.conf    \
 -v -pattiny85 -cusbasp -Pusb -B3                                                 \
--U lfuse:w:0xe2:m -U hfuse:w:0xdd:m -U efuse:w:0xff:m
+-U lfuse:w:0xc2:m -U hfuse:w:0xdd:m -U efuse:w:0xff:m
 ```
 
 Remember, you probably have to change the paths to executable and configuration file.
@@ -60,7 +60,7 @@ If you examine the structure of the menu definitions, you can see that it is ver
 
 ```
 ATtinyX5.menu.clock.internal8bod=Internal 8 MHz BOD 2.7V
-ATtinyX5.menu.clock.internal8bod.bootloader.low_fuses=0xe2
+ATtinyX5.menu.clock.internal8bod.bootloader.low_fuses=0xc2
 ATtinyX5.menu.clock.internal8bod.bootloader.high_fuses=0xdd
 ATtinyX5.menu.clock.internal8bod.bootloader.extended_fuses=0xff
 ATtinyX5.menu.clock.internal8bod.build.f_cpu=8000000L
