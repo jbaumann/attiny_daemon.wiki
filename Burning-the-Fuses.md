@@ -4,7 +4,7 @@ To calculate the exact values for the different fuses (low fuse, high fuse and e
 
 Using this fuse calculator we start with the default values for the ATTiny85, turn off CKDIV8 (we need 8MHz, not the 1 MHz default factory setting), and choose 2,7V for the brownout-detection setting (BODLEVEL 101). The startup time should be set to 6/14CK (SUT 00) according to the datasheet table 6-7 on p.28, since the brown-out detection introduces its own delay on startup to start the bandgap reference (this is not really that important the longer startup time only occurs on Reset, so in theory you could stay with SUT 10).
 
-This leads to the fuse values `0xC2`, `0xDD` and `0xFF` for low, high and extended fuse shown in the lower part of the web page.
+This leads to the fuse values `0xC2`, `0xDD` and `0xFF` for low, high and extended fuse shown in the lower part of the web page (v2.8.4 and earlier need `0xe2`, `0xDD` and `0xFF`).
 
 # Burn Fuses with AVRDude
 
