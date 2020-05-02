@@ -31,7 +31,7 @@ A modern Raspbian installation should have all necessary Python 3 packages, so t
 
 ### MQTT Functionality
 
-If you want to use the MQTT-functionality of the daemon, then you have to install paho-mqtt as a python package, which is done with pip3. If pip3 is not yet installed on your system, you can do it with the following command:
+If you want to use the MQTT-functionality, then you have to install paho-mqtt as a python package, which is done with pip3. If pip3 is not yet installed on your system, you can do it with the following command:
 
 `sudo apt install python3-pip`
 
