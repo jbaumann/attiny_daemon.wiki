@@ -48,16 +48,17 @@ Put the daemon files into a directory. The unit file references **/opt/attiny_da
 ## The short version
 
 1. Download the files in the **daemon** sub directory to your Raspberry Pi.
-2. Create a directory **/opt/attiny_daemon/** as the user **pi**: `mkdir /opt/attiny_daemon`
-3. Place everything in the directory **/opt/attiny_daemon** as the user **pi**.
-4. Change the execution flag of the daemon: `chmod +x /opt/attiny_daemon/attiny_daemon.py`
-5. Review the entries in the configuration file attiny_daemon.cfg.
-6. Copy, as superuser, the service file to **/etc/systemd/system/**: `sudo cp attiny_daemon.service /etc/systemd/system/`
-7. Enable the service: `sudo systemctl enable attiny_daemon`
-8. Check the result: `sudo systemctl status attiny_daemon` 
-9. Start the service: `sudo systemctl start attiny_daemon`
-10. Check the log for irregularities: `journalctl -r -u attiny_daemon`
-11. Every **sleeptime** seconds the daemon should write a log entry
+2. Create a directory **/opt/attiny_daemon/** as user root `sudo mkdir /opt/attiny_daemon`
+3. Change the owner of this directory to user pi `sudo chown pi /opt/attiny_daemon`
+4. Place everything in the directory **/opt/attiny_daemon** as the user **pi**.
+5. Change the execution flag of the daemon: `chmod +x /opt/attiny_daemon/attiny_daemon.py`
+6. Review the entries in the configuration file attiny_daemon.cfg.
+7. Copy, as superuser, the service file to **/etc/systemd/system/**: `sudo cp attiny_daemon.service /etc/systemd/system/`
+8. Enable the service: `sudo systemctl enable attiny_daemon`
+9. Check the result: `sudo systemctl status attiny_daemon` 
+10. Start the service: `sudo systemctl start attiny_daemon`
+11. Check the log for irregularities: `journalctl -r -u attiny_daemon`
+12. Every **sleeptime** seconds the daemon should write a log entry
 
 ## The long version (or, what is a unit file?)
 Writing a daemon today is simple work, all the heavy lifting is done by our trusty systemd (which today is prevalent on most Linux systems).
