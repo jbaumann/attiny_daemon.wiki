@@ -62,3 +62,5 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 [[The Config File]]
 
 [[Compatibility Checks and Semantic Versioning]]
+
+[[Working with Interrupts]]
