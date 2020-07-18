@@ -20,7 +20,7 @@ Most probably the compiled software will work with newer version of the librarie
   * The ATTinyCore definition provided by by https://github.com/SpenceKonde/ATTinyCore now works with the code without problems. In addition it provides a menu to choose different BOD-Levels so with this there is no need to edit board definitions by hand.
 * The USIWire-implementation used is based on https://github.com/puuu/USIWire but modified by me and can be downloaded here: https://github.com/jbaumann/USIWire
 
-In earlier versions of my code and The ATTinyCore, it generated a lot of problems when reading over the I2C. This is no longer the case, and since this core is developed actively and the resulting binaries are no longer larger than the ones created with the old ATTiny board definition, I have switched to it.
+In earlier versions of my code and the ATTinyCore, the resulting binary generated a lot of problems when reading over the I2C. This is no longer the case, and since this core is developed actively and the resulting binaries are no longer larger than the ones created with the old ATTiny board definition, I have switched to it.
 
 # Compiling the Code
 
