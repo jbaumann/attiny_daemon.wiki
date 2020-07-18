@@ -14,11 +14,13 @@ Finally we need an I2C implementation for the USI of the ATTiny. This can be fou
 ## Versions
 
 Most probably the compiled software will work with newer version of the libraries and Arduino IDE as well, but I worked with the following version:
-- The Arduino IDE version used is 1.8.12
-- The ATTiny Board definition provided by https://github.com/damellis/attiny hasn‘t been changed since 2016. No release exists, but I do not assume that it will change anytime soon.
-- The USIWire-implementation used is provided by https://github.com/puuu/USIWire, and I use the release 0.2.0.
+* The Arduino IDE version used is 1.8.12
+* There are two board definitions that can be used. I am using the ATTinyCore definition by Spence Konde.
+  * The ATTiny Board definition provided by https://github.com/damellis/attiny hasn‘t been changed since 2016. No release exists, but I do not assume that it will change anytime soon.
+  * The ATTinyCore definition provided by by https://github.com/SpenceKonde/ATTinyCore now works with the code without problems. In addition it provides a menu to choose different BOD-Levels so with this there is no need to edit board definitions by hand.
+* The USIWire-implementation used is based on https://github.com/puuu/USIWire but modified by me and can be downloaded here: https://github.com/jbaumann/USIWire
 
-Interestingly, when I tried the ATTinyCore by https://github.com/SpenceKonde/ATTinyCore, it generated a lot of problems when reading over the I2C. I will follow up on that later, but currently you have to install the above-mentioned board variant and a library instead of the ATTinyCore as an integrated solution. As an interesting side note, the produced firmware was larger and needed more SRAM.
+In earlier versions of my code and The ATTinyCore, it generated a lot of problems when reading over the I2C. This is no longer the case, and since this core is developed actively and the resulting binaries are no longer larger than the ones created with the old ATTiny board definition, I have switched to it.
 
 # Compiling the Code
 
@@ -28,9 +30,11 @@ In the main file ATTiny_Daemon.ino there are a number of variables that are pre-
 
 # Uploading the code to the ATTiny
 
-The last step is to send the code to the chip. I recommend to use an [USBASP](https://www.fischl.de/usbasp/) in-circuit programmer which is amazingly simple to use. But if you have e.g. an Atmel AVRISP mk.II then that works equally well. Or you can use an Arduino to program your ATTiny. Simply choose your programmer in the IDE and press the Upload button.
+The last step is to send the code to the chip. I recommend to use an [USBASP](https://www.fischl.de/usbasp/) in-circuit programmer which is amazingly simple to use. But if you have e.g. an Atmel AVRISP mk.II then that works equally well. Or you can use an Arduino to program your ATTiny. Simply choose your programmer in the IDE.
 
-We are now uploading the firmware without any bootloader. Since we work with a barebone chip there are no disadvantages. The advantage for our case is that the chip boots at once into its setup()-function without any delay, which lets us react faster to restarts in precarious circumstances (i.e., with the power being around or below the shutdown power level).
+The next step is to write the fuses that are providing the BOD detection, define the used clock frequency and other functionality (here is the explanation: https://github.com/jbaumann/attiny_daemon/wiki/Burning-the-Fuses). You do this by choosing the menu option "Burn Bootloader".
+
+Now press the "Upload"-Button. We are uploading the firmware without any bootloader. Since we work with a barebone chip there are no disadvantages. The advantage for our case is that the chip boots at once into its setup()-function without any delay, which lets us react faster to restarts in precarious circumstances (i.e., with the power being around or below the shutdown power level).
 
 # First Test (aka smoke test)
 
