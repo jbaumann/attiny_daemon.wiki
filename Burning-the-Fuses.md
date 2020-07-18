@@ -6,6 +6,10 @@ Using this fuse calculator we start with the default values for the ATTiny85, tu
 
 This leads to the fuse values `0xC2`, `0xDD` and `0xFF` for low, high and extended fuse shown in the lower part of the web page (v2.8.4 and earlier need `0xe2`, `0xDD` and `0xFF`).
 
+# Burn Fuses with ArduinoIDE and the ATTinyCore
+
+With the ATTinyCore implementation by Spence Konde burning the fuses is extremely simple. Choose the correct entries in the menu (Board "ATTiny 25/45/85", Chip "ATTiny 85", Clock "8Mhz Internal", BOD Level "2.7V") and then use the menu item "Burn Bootloader" to set the fuses. These will not have the exact values given above (the startup time is left untouched) but they are good enough.
+
 # Burn Fuses with AVRDude
 
 To burn the fuses you use the program avrdude that is part of the ArduinoIDE. Sadly, it is a bit hidden and its location changes from time to time. The best way to identify the program path and the path to the configuration file for it is to simply copy & paste it from the output window of the ArduinoIDE after you have flashed the firmware to the ATTiny.
@@ -44,7 +48,7 @@ Remember, you probably have to change the paths to executable and configuration 
 
 In principle writing the fuses should not interfere with the firmware you have already flashed, but time and again I had some problems with it and so I simply always flash the firmware again whenever I have changed the fuses.
 
-# Burn Fuses with the ArduinoIDE
+# Burn Fuses with the ArduinoIDE and the old ATTiny Board Definition
 
 The ArduinoIDE can burn fuses as well, but only those that are hidden beneath menu items. If, for instance, you choose "Tools->Clock: Internal 1MHz" or "Tools->Clock: External 20MHz", this in fact leads to the ArduinoIDE using preconfigured entries for the fuses that are then burned whenever you choose the menu item "Tools->Burn Bootloader".
 
