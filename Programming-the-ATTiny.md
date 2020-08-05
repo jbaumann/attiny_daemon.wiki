@@ -44,10 +44,10 @@ Now, without connecting your board to the Raspberry, simply provide 3.3-5V to us
 
 # Installing the Hardware
 
-The version 1.7 of the PCB has to be installed on pins 3, 4, 5, 6 with the ATTiny oriented inwards (i.e., hovering above the RPi). This means two pins are left of our four-pin female header. Please be careful to select the correct placement and verify it again before connecting the system to power.
+The version 1.7 and 1.8 of the PCB has to be installed on pins 3, 4, 5, 6 with the ATTiny oriented inwards (i.e., hovering above the RPi). This means two pins are left of our four-pin female header. Please be careful to select the correct placement and verify it again before connecting the system to power.
 
 There shouldn‘t be a problem if the connector is placed one row to the left or right of the correct position, or even if it is plugged in on the wrong end of the header. The only way I see (without practical tests) to possibly destroy something is by installing the board facing outwards. But you won‘t do that, won‘t you?
 
-The version 1.8 of the PCB is simply installed on the first 3 columns of the header (i.e. pins 1-6). We do not need the outermost pins, but use them for additional stability. Additionally the probability of connecting the PCB to the header the wrong way is even lower than before.
+The version 1.8shim of the PCB is simply installed on the first 3 columns of the header (i.e. pins 1-6). We do not need the outermost pins, but use them for additional stability. Additionally the probability of connecting the PCB to the header the wrong way is even lower than before. I would suggest that you use this variant (I do).
 
 Ok, and now check the placement of the board again.
