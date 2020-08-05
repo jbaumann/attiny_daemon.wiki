@@ -14,7 +14,7 @@ Finally we need an I2C implementation for the USI of the ATTiny. This can be fou
 ## Versions
 
 Most probably the compiled software will work with newer version of the libraries and Arduino IDE as well, but I worked with the following version:
-* The Arduino IDE version used is 1.8.12
+* The Arduino IDE version used is 1.8.13
 * There are two board definitions that can be used. I am using the ATTinyCore definition by Spence Konde.
   * The ATTiny Board definition provided by https://github.com/damellis/attiny hasn‘t been changed since 2016. No release exists, but I do not assume that it will change anytime soon.
   * The ATTinyCore definition provided by by https://github.com/SpenceKonde/ATTinyCore now works with the code without problems. In addition it provides a menu to choose different BOD-Levels so with this there is no need to edit board definitions by hand.
