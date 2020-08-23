@@ -1,5 +1,5 @@
 # The Problem
-The problem with the Geekworm UPS is, as has been stated before that it is in fact, no UPS. If power fails, then the system switches to battery. But when power is reestablished, then the battery is not charged again. This makes the HAT useless without modifications.
+The problem with the Geekworm 1 UPS is, as has been stated before that it is in fact, no UPS. If power fails, then the system switches to battery. But when power is reestablished, then the battery is not charged again. This makes the HAT useless without modifications.
 
 # The Analysis
 
