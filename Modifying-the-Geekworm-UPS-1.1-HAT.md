@@ -1,16 +1,20 @@
 # The Board
 
+The following information and the pictures have been provided by Harald Sattler. Thank you, Harald.
+
 The Geekworm UPS 1.1 hat can be recognized fairly easily because the text “Raspi UPS HAT V1.1” is printed on it. If you have one of these the modification is very simple and consists of two steps.
 
 # Adding the Power Cable
 
-You need to solder one (red) cable to the anode of one of the diodes (the 2 black SMDs near the Micro USB connector and adjacent to the battery connector). The anode is the side without the ring i.e., the pin pointing toward the Micro USB connector.
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm-v1.1_VCC_Cable.jpg" height=400px>
 
-TODO: Add Picture
+You need to solder one (red) cable to the anode of one of the diodes (the 2 black SMDs near the Micro USB connector and adjacent to the battery connector). The anode is the side without the ring i.e., the pin pointing toward the Micro USB connector. An alternative, as shown in the picture is to solder the cable directly to the battery connector. Another alternative would be to splice the cable into the battery cable itself.
 
 # Adding the Switch Cable
 
-TODO: Add description and picture
+<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm-v1.1_Switch_Cable.jpg" height=400px>
+
+You need to solder one (orange) cable to the switch as shown in the picture.
 
 ## Reset Configuration for the Geekworm UPS v1.1
 
