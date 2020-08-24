@@ -28,6 +28,6 @@ For the modified Geekworm UPS v1.1 we need to „press“ the switch for 4 secon
 
 | Option Name | Default | Comment |
 | :--- | :---: | :--- |
-| reset configuration | 1\|3 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 1: Reset by „pressing“ a switch twice (pulling the line down for the reset pulse lenght turns the switch once)<br> Bit 1 = 0: Do not check external voltage (external voltage is _not_ connected to RPi Vcc)<br>Bit 1 = 1: Check external voltage: (external voltage is connected to RPi Vcc)<br>Recommended for Geekworm UPS2 is the value 3 (including connecting the EXT_V pin to the RPi Vcc via the jumper) |
+| reset configuration | 1\|3 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 1: Reset by „pressing“ a switch twice (pulling the line down for the reset pulse lenght turns the switch once)<br> Bit 1 = 0: Do not check external voltage (external voltage is _not_ connected to RPi Vcc)<br>Bit 1 = 1: Check external voltage: (external voltage is connected to RPi Vcc)<br>Recommended for Geekworm UPS1v1.1 is the value 3 (including connecting the EXT_V pin to the RPi Vcc via the jumper) |
 | reset pulse length | 4000 | This is the length of the pulse used to execute the reset (4000ms Since the switch has to be pressed) |
 | switch recovery delay | 1000 | This is the time in ms to wait before „pressing“ the switch again (needed since we are in switch mode)|
