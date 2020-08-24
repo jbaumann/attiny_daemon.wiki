@@ -16,7 +16,7 @@ You need to solder one (red) cable to the anode of one of the diodes (the 2 blac
 
 You need to solder one (orange) cable to the switch as shown in the picture.
 
-# Modification Full View
+# Full View
 
 The following picture gives an overview of the fully modified Geekworm v1.1:
 
