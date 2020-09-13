@@ -5,6 +5,7 @@ On this page you can find detailed instructions that you can follow to build and
 [[Walkthrough: Installing the ATTiny_Daemon in 10 Easy Steps]]
 
 The minimum you should read if you want to use the ATTiny Daemon are the following pages:
+- [[Modifying the GeeekPi UPS]] - here you learn how to do the hardware modification of the GeeekPi UPS
 - [[Modifying the Geekworm UPS 2 HAT]] - here you learn how to do the hardware modification of the Geekworm UPS 2 Hat
 - [[Modifying the Geekworm UPS 1.1 HAT]] - here you learn how to do the hardware modification of the second version of the old Geekworm UPS Hat, v1.1
 - [[Modifying the Geekworm UPS 1.0 HAT]] - here you learn how to do the hardware modification of the old Geekworm UPS Hat
