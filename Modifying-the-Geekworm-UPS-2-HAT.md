@@ -10,10 +10,10 @@ Some of the hardware features are:
 - Through-hole connection to the 5V output of the UPS, allowing to connect additional devices directly.
 - Solder bridges allowing to change the physical pin to which SDA And SCL are connected. This also allows to fully disconnect the I2C if needed.
 - The UPS functionality can be changed using a switch (SW1), that when turned on, protects the battery and turns the UPS automatically of when reaching 3V. In addition the UPS is turned off when a specific pin of the RPi is pulled low (this can be configured using a dtoverlay). If the switch is off, then the UPS is turned on and off using the button S1.
-* The pin used together with SW1 to turn off the UPS can be changed using a solder bridge and is not connected by default.
-* The charge current can be configured between 1A and 3A using solder bridges.
-* The charging chip is a modern MPS-MP2632 that is optimized for LiIon-batteries.
-* The battery is always charged as needed when primary power is attached 
+- The pin used together with SW1 to turn off the UPS can be changed using a solder bridge and is not connected by default.
+- The charge current can be configured between 1A and 3A using solder bridges.
+- The charging chip is a modern MPS-MP2632 that is optimized for LiIon-batteries.
+- The battery is always charged as needed when primary power is attached 
 
 The problem is that when the switch is on, then it can turn everything off automatically but cannot turn it on again, and I could not get it to turn on automatically whatever I tried. Furthermore, when the switch is on and the system has shut off then the button cannot turn it back on again. After having experimented with it quite a lot I decided to leave it in the off-position and ignore it for the ATTiny Daemon.
 
