@@ -28,8 +28,8 @@ another file with an arbitrary path can be provided as a config file.
 | timeout | 60 | This is the time in seconds until the ATTiny decides that the RPi has shut down and has to be restarted by resetting it.|
 | sleeptime | 20 | This is the sleep time in seconds for the daemon until it checks the ATTiny Daemon for the next time. |
 | force shutdown | True | If this option is set (and the option primed as well), then the system does a hard shutdown at the shutdown voltage by turning off the Geekworm UPS. |
-| shutdown voltage | 3200 | Until 2.11.5: This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
-| ups shutdown voltage | 3200 | After 2.11.5.: This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
+| shutdown voltage | 3200 | Until v2.11.5: This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
+| ups shutdown voltage | 3200 | After v2.11.5.: This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
 | warn voltage | 3400 | This is the voltage in Millivolts at which the ATTiny Daemon warns the RPi to shut down. |
 | restart voltage | 3900 | At this voltage (in Millivolts) the ATTiny tries to restart the RPi if it is not running. |
 | battery voltage coefficient | 1000 | This is the coefficient used as a factor with which the battery voltage measurement is multiplied (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
@@ -40,7 +40,8 @@ another file with an arbitrary path can be provided as a config file.
 | temperature constant | -270 | This is the constant added to the temperature measurement after the multiplication (times 1.000). See [[Compensating Measurement Errors]] for a detailed explanation. |
 | i2c address | 0x37 | This is the I2C address of the ATTiny, shouldn't have to be changed normally. |
 | reset configuration | 0\|3 | This value configures how the ATTiny daemon tries to reset the system:<br>Bit 0 = 0: Reset using a voltage level change (pulling the line low turns off the UPS)<br>Bit 0 = 1: Reset by „pressing“ a switch twice (pulling the line down for the reset pulse lenght turns the switch once)<br> Bit 1 = 0: Do not check external voltage (external voltage is _not_ connected to RPi Vcc)<br>Bit 1 = 1: Check external voltage: (external voltage is connected to RPi Vcc)<br>Recommended for Geekworm UPS1 is the value 0, for the Geekworm UPS2 the value 3 (including connecting the EXT_V pin to the RPi Vcc via the jumper) <br>(since v2.4)  |
-| reset pulse length | 200\|4000 | This is the length of the pulse used to execute the reset (200ms if the reset is induced by a voltage level change, 4000ms if a switch has to be pressed) <br>(since v2.4) |
+| reset pulse length | 200\|4000 | Until v2.11.5: This is the length of the pulse used to execute the reset (200ms if the reset is induced by a voltage level change, 4000ms if a switch has to be pressed) <br>(since v2.4) |
+| pulse length | 200\|4000 | After v2.11.5: This is the length of the pulse used to execute the reset (200ms if the reset is induced by a voltage level change, 4000ms if a switch has to be pressed) <br>(since v2.4) |
 | switch recovery delay | 200\|1000 | This is the time in ms to wait before consecutive actions, „pressing“ the switch again when in switch mode, changing the voltage to high again in low voltage mode<br>(since v2.4)|
 |led off mode | false | Set this to true if you do not want the LED to blink at all. This could be helpful to heighten the WAF. |
 
