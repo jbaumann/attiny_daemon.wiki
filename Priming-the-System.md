@@ -4,4 +4,4 @@ But even without priming you get access to the measured voltages and the button 
 
 # Important Caveat
 
-Before actually priming the system the battery should be charged well above the `warn voltage` (around 0.2V higher should be safe). This ensures that the internal state machine is perfectly adjusted to the real situation.
+Before actually priming the system the battery should be charged well above the `warn voltage` (around 0.2V higher should be safe). This ensures that the internal state machine is perfectly adjusted to the real situation. Furthermore, if you use the configuration options that rely on measuring the external voltage ensure that the voltage is more or less correct (using the respective configuration options). The voltage that is used to decide whether an external voltage is available is 4.75V (below that the voltage is no longer in the allowed range for USB voltages).
