@@ -43,8 +43,6 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[Raspberry Pi Startup or how long can we pull the plug?]]
 
-[[Modifying the Geekworm UPS HAT]]
-
 [[Assembling the ATTiny_Daemon Hardware]]
 
 [[Connecting the ATTiny_Daemon Hardware]]
@@ -52,6 +50,16 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 [[Brown-Out Detection]]
 
 [[LED Signals]]
+
+### Modifying the UPS
+
+[[Modifying the GeeekPi UPS]]
+
+[[Modifying the Geekworm UPS 2 HAT]]
+
+[[Modifying the Geekworm UPS 1.1 HAT]]
+
+[[Modifying the Geekworm UPS 1.0 HAT]]
 
 ### Software Topics
 
