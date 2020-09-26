@@ -38,7 +38,7 @@ Add a bit of solder to the plus side of the battery holder. Cut a red Dupont cab
 
 ## Reset Configuration for the GeeekPi UPS
 
-For the modified GeeekPi we need to „press“ the switch for more than 50ms to turn the UPS on and for 4s to turn it off again. Depending on whether you used the jumper on the ATTiny Daemon PCB to connect the ATTiny to the RPi’s 5V power you additionally let the system check the voltage (this is highly recommended). The config file entries for this are:
+For the modified GeeekPi we need to „press“ the switch for more than 50ms to turn the UPS on and for 4s to turn it off again. Depending on whether you used the jumper on the ATTiny Daemon PCB to connect the ATTiny to the RPi’s 5V power you can additionally let the system check the voltage (this is highly recommended). The config file entries for this are:
 
 | Option Name | Default | Comment |
 | :--- | :---: | :--- |
