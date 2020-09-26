@@ -21,6 +21,7 @@ pi@raspberrypi:~ $ i2cdetect -y 1
 ~~~~
 In the next step you can use one of the supplied Python scripts (useATTiny.py, readFuses.py or showStateAndBattery.py) to access the ATTiny. These scripts should print out some values.
 
+### Changing the I2C Clock
 If you do not see the register printout of i2cdetect or if the scripts return only errors, and you are sure that you have installed everything correctly, you can try to change the clock rate of the I2C bus. You can do this by changing a line in the file `/boot/config.txt`. This file contains a lot of system-relevant configuration and a wrong entry here might stop your system from booting. You have been warned... Search for the following line:
 
 `dtparam=i2c_arm=on`
@@ -30,6 +31,18 @@ This is the line that raspi-config has added to this file to turn on the I2C bus
 `dtparam=i2c_arm=on,i2c_arm_baudrate=60000`
 
 This lowers the I2C clockrate from 100KHz to 60KHz and lets us work around one bug/limitation in the Raspberry Pi implementation of the I2C bus (if you are interested in the details, look up clock stretching on the RPi). If everything works now, then you can try the same with the value 80000 instead to increase the I2C speed (but 60KHz is definitely good enough for us).
+
+### Switching to a Software-Driven I2C Implementation (Bit-Banging)
+
+An alternative with today's fast Raspberries is to use a software implementation instead of the hardware implementation without clock stretching. You can do this by changing the line
+
+`dtparam=i2c_arm=on`
+
+in the file /boot/config.txt to
+
+`dtoverlay=i2c-gpio,i2c_gpio_sda=2,i2c_gpio_scl=3,i2c_gpio_delay_us=2,bus=1`
+
+It is important that you do not have both lines active. The parameter _i2c_gpio_delay_us_ defines the speed of the I2C bus. The value 2 results in a speed of 100KHz, higher values result in a slower bus speed.
 
 ## Python
 
