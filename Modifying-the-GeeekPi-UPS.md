@@ -13,7 +13,7 @@ Some of its hardware features are:
 - The system is specified for a maximum current of 4A (I haven’t tested that)
 - It offers two USB-A and one USB-C ports as output for charging other devices
 - It has one Micro-USB port for connecting primary power (no USB-C)
-- It provides a Coulometer to measure voltage and current. This is the secondary power going to the RPi, and as such can give insight into the current load of the RPi. But it doesn’t provide any information about the battery voltage or current.
+- It provides a Coulomb meter to measure voltage and current. This is the secondary power going to the RPi, and as such can give insight into the current load of the RPi. But it doesn’t provide any information about the battery voltage or current.
 
 There is no way to turn the UPS off or on from the RPi, the only way is the blue button that when pressed for a short time turns the UPS on and when pressed for a long time turns the UPS off (I had to implement additional functionality to reflect that).
 
