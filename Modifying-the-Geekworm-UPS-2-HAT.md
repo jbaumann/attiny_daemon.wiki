@@ -1,6 +1,6 @@
 # The Geekworm UPS 2
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Top_Full_Unmodified.jpeg" height=400px><img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Unmodified.jpeg" height=400px>
+<img src="miscellaneous/Geekworm2/GW_UPS2_Top_Full_Unmodified.jpeg" height=400px><img src="miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Unmodified.jpeg" height=400px>
 
 The PCB(see pictures above, first top, then bottom view) is very nicely done, with a lot of small details that show that a lot of thought has gone into the design.
 Some of the hardware features are:
@@ -33,13 +33,13 @@ When I experimented with it and with different Raspberry Pis (from a ZeroW to a 
 
 If you look at the following Oscilloscope graph you can see that the voltage drop is substantial:
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/oscilloscope/Turn_On_When_Charged_2A_full_bandwidth.png" width=50%>
+<img src="miscellaneous/Geekworm2/oscilloscope/Turn_On_When_Charged_2A_full_bandwidth.png" width=50%>
 
 We can see that with 2A the drop is substantial.
 
 Interestingly removing the primary power is handled very gracefully and the drop is within the specification for USB voltage:
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/oscilloscope/Turn_Off_When_Charged_2A_full_bandwidth.png" width=50%>
+<img src="miscellaneous/Geekworm2/oscilloscope/Turn_Off_When_Charged_2A_full_bandwidth.png" width=50%>
 
 I know that normally this type of measurement is only done with 20MHz bandwidth, but I was interested in everything that was happening. And we can see that the noise is unproblematic and quite acceptable.
 
@@ -65,23 +65,23 @@ To reduce the charge current we have to remove the solder bridge from CC2 and ad
 
 Use solder wick to remove the solder from CC2. I like to use additional flux from a flux pen to make the removal easier, but this is not necessary.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_CC2_Unconnected.jpeg" width=50%>
+<img src="miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_CC2_Unconnected.jpeg" width=50%>
 
 Add a bit of solder first to one of the pads of CC1, then to the other. Now add flux, heat both pads and add solder until the solder bridge is established.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_CC1_POFF6_Connected2.jpeg" width=50%>
+<img src="miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_CC1_POFF6_Connected2.jpeg" width=50%>
 
 ## Adding the Switch Cable
 
 Cut an orange Dupont cable to length and solder it to the pin named "Switch" in the full picture. The detail picture shows that it is the pad further from the border. To make the soldering easier you can add a bit of solder to this pad before soldering the Dupont cable to it.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Switch_Cable.jpeg" width=50%><img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_Switch_Cable.jpeg" width=50%>
+<img src="miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Switch_Cable.jpeg" width=50%><img src="miscellaneous/Geekworm2/GW_UPS2_Bottom_Detail_Switch_Cable.jpeg" width=50%>
 
 ## Adding the Power Cable
 
 Add a bit of solder to the battery connector pad (labeled VBat in the full picture). Cut a red Dupont cable to length and solder it to this pad.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Switch_VCC_Cable.jpeg" width=50%>
+<img src="miscellaneous/Geekworm2/GW_UPS2_Bottom_Full_Switch_VCC_Cable.jpeg" width=50%>
 
 # Summary
 

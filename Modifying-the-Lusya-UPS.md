@@ -1,6 +1,6 @@
 The Lusya UPS
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Lusya/Lusya_Unmodified.jpeg" height=400px>
+<img src="miscellaneous/Lusya/Lusya_Unmodified.jpeg" height=400px>
 
 Some of its hardware features are:
 - Mounted from the bottom, power is transferred using a USB cable (provided together with mounting screws and spacers)
@@ -19,7 +19,7 @@ As often as I turned the power supply on and off, I was never able to let the RP
 
 # The Modification
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Lusya/Lusya_Modified.jpeg" height=400px>
+<img src="miscellaneous/Lusya/Lusya_Modified.jpeg" height=400px>
 
 The modification is extremely simple and minimal. Since this UPS already contains a connector for the switch, you don't have to solder that (you can if you prefer a permanent connection, solder it to the left side of the connector). So you only have to solder the cable that provides the battery power used to power the ATTiny.
 

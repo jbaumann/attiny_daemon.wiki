@@ -6,13 +6,13 @@ The Geekworm UPS 1.1 hat can be recognized fairly easily because the text “Ras
 
 # Adding the Power Cable
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm1.1/Geekworm-v1.1_VCC_Cable.jpg" height=400px>
+<img src="miscellaneous/Geekworm1.1/Geekworm-v1.1_VCC_Cable.jpg" height=400px>
 
 You need to solder one (red) cable to the anode of one of the diodes (the 2 black SMDs near the Micro USB connector and adjacent to the battery connector). The anode is the side without the ring i.e., the pin pointing toward the Micro USB connector. An alternative, as shown in the picture is to solder the cable directly to the battery connector. Another alternative would be to splice the cable into the battery cable itself.
 
 # Adding the Switch Cable
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm1.1/Geekworm-v1.1_Switch_Cable.jpg" height=400px>
+<img src="miscellaneous/Geekworm1.1/Geekworm-v1.1_Switch_Cable.jpg" height=400px>
 
 You need to solder one (orange) cable to the switch as shown in the picture.
 
@@ -20,7 +20,7 @@ You need to solder one (orange) cable to the switch as shown in the picture.
 
 The following picture gives an overview of the fully modified Geekworm v1.1:
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/Geekworm1.1/Geekworm-v1.1_Modified.jpg" height=400px>
+<img src="miscellaneous/Geekworm1.1/Geekworm-v1.1_Modified.jpg" height=400px>
 
 ## Reset Configuration for the Geekworm UPS v1.1
 

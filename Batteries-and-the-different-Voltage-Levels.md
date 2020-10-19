@@ -8,7 +8,7 @@ Rechargable Li-Ion battery are ubiquitous and are used for nearly every portable
 
 If we look at a typical discharge chart for Li-Ion batteries at low currents it looks like the following drawing (lovingly hand-drawn by yours truly). Principally we do not have to worry as long as the battery is still in the blue or green areas i.e., above 3.2-3.4V (depending on the battery). These areas together hold about 80% of the charge, so to shut down after that would be totally ok. The problem we face is that these discharge graphs, while looking very nice, show the battery under a constant and comparatively low load.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/liion_typical_discharge_graph.png" width=100%>
+<img src="miscellaneous/liion_typical_discharge_graph.png" width=100%>
 
 Our use case is totally different. The RPi needs up to 2A at 5V (if we are careful), which means more than 3A at 3V. This leads to a flattened discharge graph. What does this mean for us? With a typical battery (2500mAh) we get to 3,4V at around 50% capacity and to 3,2V at around 20-30% charge with the RPi as a load. 
 

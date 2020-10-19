@@ -1,10 +1,10 @@
 # The GeeekPi UPS
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/GeeekPi/GeeekPi.jpg" height=400px>
+<img src="miscellaneous/GeeekPi/GeeekPi.jpg" height=400px>
 
 I forgot to take a picture of the unmounted UPS, so I used one from the website. But here is another picture of the modified and fully mounted UPS with a Raspberry Pi 3B+.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/GeeekPi/GeeekPiMountedDiag.jpg" height=400px>
+<img src="miscellaneous/GeeekPi/GeeekPiMountedDiag.jpg" height=400px>
 
 Some of its hardware features are:
 - Mounted from the bottom, contacts are made using Pogo Pins (everything needed for mounting, screws etc. are part of the package)
@@ -26,7 +26,7 @@ The modification is simple and minimal. It contains of two cables soldered to th
 
 Cut an orange Dupont cable to length and solder it to the pin shown in the following picture.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/GeeekPi/GeeekPi_Switch_Cable.jpg" height=400px>
+<img src="miscellaneous/GeeekPi/GeeekPi_Switch_Cable.jpg" height=400px>
 
 It is on the left side nearer to the PCB. You can also measure the pins against GND and it should be the only one not connected to GND. As a test you can connect the UPS after you soldered the cable and connect the cable to GND. If the state of the UPS changes then you got the right connection.
 
@@ -34,7 +34,7 @@ It is on the left side nearer to the PCB. You can also measure the pins against 
 
 Add a bit of solder to the plus side of the battery holder. Cut a red Dupont cable to length and solder it to this.
 
-<img src="https://github.com/jbaumann/attiny_daemon/blob/master/miscellaneous/GeeekPi/GeeekPi_VCC_Cable.jpg" height=400px>
+<img src="miscellaneous/GeeekPi/GeeekPi_VCC_Cable.jpg" height=400px>
 
 ## Reset Configuration for the GeeekPi UPS
 
