@@ -58,7 +58,9 @@ Then cut all the wires with a side cutter.
 
 <img src="miscellaneous/Assembly/Assembly-04.jpeg" width=50%>
 
-The next step is the 6-pin header. There are multiple ways to solder it to the PCB. One easy way is to simply solder the header flat to the underside of the PCB, and I have designed the pads on the underside so that this can be done without problems.
+The next step is the 6-pin header. You can either use a female or a male pin header, obviously you need to use the opposite for the cables. I like to use the female header here because I think that having these pins exposed might be risky, but the opposite having the cables expose e.g. the battery power can be seen as equally problematic. Ymmv...
+
+There are multiple ways to solder it to the PCB. One easy way is to simply solder the header flat to the underside of the PCB, and I have designed the pads on the underside so that this can be done without problems.
 
 <img src="miscellaneous/Assembly/Assembly-05.jpeg" width=50%>
 
