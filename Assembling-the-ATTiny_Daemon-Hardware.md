@@ -38,7 +38,7 @@ Get all the parts, the PCB,  a good light on your workbench, the tools you will 
 
 ### Starting the assembly
 
-The best way to assemble a PCB is to start with the parts with the lowest height and the lowest number of pins. One advantage is the your parts cannot fall of if you can press the PCB against the workbench and thus ensure that the parts stay where they should be, the second advantage is that it is easier to fix mistakes (and they will happen...).
+The best way to assemble a PCB is to start with the parts with the lowest height and the lowest number of pins. One advantage is that your parts cannot fall off if you can press the PCB against the workbench and thus ensure that the parts stay where they should be, the second advantage is that it is easier to fix mistakes (and they will happen...).
 
 Do not solder the capacitor yet, because its placement under the IC socket warrants special consideration.
 
