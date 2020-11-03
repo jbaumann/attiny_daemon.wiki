@@ -44,6 +44,12 @@ in the file /boot/config.txt to
 
 It is important that you do not have both lines active. The parameter _i2c_gpio_delay_us_ defines the speed of the I2C bus. The value 2 results in a speed of 100KHz, higher values result in a slower bus speed.
 
+### The Last Resort
+
+If you get errors at irregular intervals and the message `Lost connection to ATTiny` again and again, regardless of what you do, then the last resort might be to reinstall the whole OS. I had this problem with one RPi 3 with an older (but always updated) installation of Raspbian.
+
+After months of tests and different approaches to solve this problem I finally installed the same version of Raspbian from scratch. Since then this installation works without any problems whatsoever. Test this with a new installation on another SD card first to verify that the problem is not the result of another underlying issue.
+
 ## Python
 
 The daemon is written in Python 3. Even though Python 2 is still used very often, it is deprecated and support for it will stop soon (at the beginning of 2020). 
