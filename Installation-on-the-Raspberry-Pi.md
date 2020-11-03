@@ -70,7 +70,7 @@ Copy the script `attiny_daemon_mqtt_status.py` to a place of your liking togethe
 
 The last step is to add this script to the crontab of the user pi. This done by executing `crontab -e. Here you add a line with the following content:
 
-``
+`* * * * * /opt/attiny_daemon/attiny_daemon_mqtt_status.py`
 
 Now the script will be executed once a minute and publish the state to MQTT. If anything goes wrong during execution, then a mail will be sent to the user pi. And that is it.
 
