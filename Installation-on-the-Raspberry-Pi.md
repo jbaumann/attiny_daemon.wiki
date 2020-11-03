@@ -52,7 +52,9 @@ A modern Raspbian installation should have all necessary Python 3 packages, so t
 
 `sudo apt install python3-smbus`
 
-### MQTT Functionality
+## MQTT Functionality
+
+### Prerequisites
 
 If you want to use the MQTT-functionality, then you have to install paho-mqtt as a python package, which is done with pip3. If pip3 is not yet installed on your system, you can do it with the following command:
 
@@ -61,6 +63,16 @@ If you want to use the MQTT-functionality, then you have to install paho-mqtt as
 Now you can use pip3 to install the mqtt library used:
 
 `pip3 install paho-mqtt`
+
+### Installing the Script
+
+Copy the script `attiny_daemon_mqtt_status.py` to a place of your liking together with the file attiny_i2c.py. I suggest keeping it in the same directory as the attiny_daemon. Edit the copied script and edit at least the variable `_topic` to set the mqtt topic to which the state should be published. If your MQTT server is not situated on localhost and/or the default port then edit those as well. You can also enter a user and password, and finally, add any additional information you want to the posted json.
+
+The last step is to add this script to the crontab of the user pi. This done by executing `crontab -e. Here you add a line with the following content:
+
+``
+
+Now the script will be executed once a minute and publish the state to MQTT. If anything goes wrong during execution, then a mail will be sent to the user pi. And that is it.
 
 # Installation as a Daemon
 
