@@ -25,8 +25,8 @@ another file with an arbitrary path can be provided as a config file.
 | primed | true | This option arms the ATTiny Daemon. As long as this option is set to `false`you can experiment and read all values of the ATTiny Daemon without it influencing your system in any way (apart from showing up as an I2C device). |
 | loglevel | DEBUG | This is the log level for all messages in the system log file. Available levels are DEBUG, INFO, WARNING, ERROR, CRITICAL. |
 | button function | shutdown | The possible options are `shutdown`, `reboot` and `nothing`. |
-| timeout | 60 | This is the time in seconds until the ATTiny decides that the RPi has shut down and has to be restarted by resetting it.|
-| sleeptime | 20 | This is the sleep time in seconds for the daemon until it checks the ATTiny Daemon for the next time. |
+| timeout | 60 | This is the time in seconds until the ATTiny decides that the RPi has shut down and has to be restarted by resetting it. This should be longer than a reboot cycle of the RPi takes in the worst case. |
+| sleeptime | 15 | This is the sleep time in seconds for the daemon until it checks the ATTiny Daemon for the next time. The best value is between `timeout/3` and `timeout/4` |
 | force shutdown | True | If this option is set (and the option primed as well), then the system does a hard shutdown at the shutdown voltage by turning off the Geekworm UPS. |
 | shutdown voltage | 3200 | Until v2.11.5: This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
 | ups shutdown voltage | 3200 | After v2.11.5.: This is the voltage in Millivolts at which the ATTiny Daemon executes a hard shutdown. You should ensure that this voltage is sufficiently below the warn voltage (200mV should be safe). |
