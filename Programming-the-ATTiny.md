@@ -30,7 +30,7 @@ In the main file ATTiny_Daemon.ino there are a number of variables that are pre-
 
 # Uploading the code to the ATTiny
 
-The last step is to send the code to the chip. I recommend to use an [USBASP](https://www.fischl.de/usbasp/) in-circuit programmer which is amazingly simple to use. But if you have e.g. an Atmel AVRISP mk.II then that works equally well. Or you can use an Arduino to program your ATTiny. Simply choose your programmer in the IDE.
+The last step is to send the code to the chip. I recommend to use a very nice programmer by Burgduino that provides the functionality to reset all fuses (High-Voltage-Programmer) in addition to its normal programmer functionality [AFRP-V200](https://www.tindie.com/products/soubitos/attiny-fuse-reset-programmer-afrp-v200/) or an [USBASP](https://www.fischl.de/usbasp/) in-circuit programmer which is amazingly simple to use. But if you have e.g. an Atmel AVRISP mk.II then that works equally well. Or you can use an Arduino to program your ATTiny. Simply choose your programmer in the IDE.
 
 The next step is to write the fuses that are providing the BOD detection, define the used clock frequency and other functionality (here is the explanation: https://github.com/jbaumann/attiny_daemon/wiki/Burning-the-Fuses). You do this by choosing the menu option "Burn Bootloader".
 
