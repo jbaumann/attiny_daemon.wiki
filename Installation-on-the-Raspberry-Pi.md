@@ -1,5 +1,30 @@
 # Prerequisites
 
+## User
+
+When installing the ATTiny Daemon as a service we let it run as the user pi. Since the Daemon has to shut down the RPi when the battery is low, it needs to call the system command shutdown, which can only be executed by the super user root. Raspbian (and Unix in general) has an elegant solution, the command `sudo`, which we use for this.
+
+The necessary prerequisite is that the user pi can execute `sudo`without entering a password. This is the case in a normal Raspbian installation, but may not be the case in yours. To test it, enter the following command:
+
+`sudo ls`
+
+If this works without requesting a password, then everything is fine.
+
+If the system requests a password, then we have to reconfigure it to work without that. Check the file `/etc/sudoers.d/010_pi-nopasswd`. In a default Raspbian installation it should contain the following:
+
+~~~~
+pi ALL=(ALL) NOPASSWD: ALL
+~~~~
+
+Using the command `sudo visudo /etc/sudoers.d/010_pi-nopasswd` you can change this to:
+
+~~~~
+#pi ALL=(ALL) NOPASSWD: ALL
+pi ALL=(ALL) NOPASSWD: /sbin/shutdown
+~~~~
+
+Please be very! careful when editing this file, because if this file contains errors you cannot use `sudo` anymore.
+
 ## System
 
 We are going to communicate with the ATTiny Daemon using I2C. This means that we have to enable it on our Raspberry Pi (most probably you have done that already to read out the voltage from the Geekworm UPS HAT).
