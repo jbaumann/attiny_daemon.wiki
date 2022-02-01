@@ -20,6 +20,6 @@ For every one of the measurements, battery, external voltage and temperature, th
 
 # Calculating the correct Values
 
-Let us assume that you have measured two values V<sub>m1</sub> and V<sub>m2</sub> and that the ATTiny has reported the values V<sub>t1</sub> and V<sub>t2.</sub>. By viewing the values from the ATTiny as the x values and the measured values as the y values we have two points the describe the projection from the values seen by the ATTiny to the actual values measured. Using this and the standard linear equation ax+b we can compute the coefficient a and the constant b. Writing this (even though it is simple) as a normal formula in github markdown is a futile exercise, so look it up.
+Let us assume that you have measured two values V<sub>m1</sub> and V<sub>m2</sub> and that the ATTiny has reported the values V<sub>t1</sub> and V<sub>t2.</sub>. By viewing the values from the ATTiny as the x values and the measured values as the y values we have two points that describe the projection from the values seen by the ATTiny to the actual values measured. Using this and the standard linear equation ax+b we can compute the coefficient a and the constant b. Writing this (even though it is simple) as a normal formula in github markdown is a futile exercise, so look it up.
 
 The you can use one of the many online calculators to do this, or use the following excel file that I prepared for your convenience: [Calculate Coefficient and Constant](miscellaneous/Calculate.xlsx)
