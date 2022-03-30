@@ -10,5 +10,6 @@ We only have one LED, but we can signal quite a lot with it. Here is a list of s
 | LED blinks once when turned on              | primed is 0 or system is in shutdown|
 | LED blinks 5 times in fast succession       | RPi should take action, possibly shut down|
 | LED blinks 10 times in very fast succession | RPi has not accessed the I2C interface for more than "timeout" seconds. System is restarted|
+| LED blinks 5 times in slow succession | RPi has not accessed the I2C interface for more thant "timeout" seconds, but a restart has already been tried without success. Nothing will be done |
 | LED sends SOS                               |  wrong fuse settings|
 
