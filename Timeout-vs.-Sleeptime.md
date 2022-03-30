@@ -18,4 +18,4 @@ The shorter this interval is, the sooner you get a warning regarding a low volta
 
 The timeout is the time used by the ATTiny to determine whether the RPi is still alive, the sleeptime is the interval used by the Raspberry to get updates about the current situation from the ATTiny. The first should be comparatively long, the second comparatively short.
 
-The values I use are 60 seconds for the timeout and 20 seconds for the sleeptime. But these come from my need to experiment and play with the system. Good values might be 120 seconds for the timeout and 60 seconds for the sleeptime in a production environment.
+The values I use are 60 seconds for the timeout and 20 seconds for the sleeptime. But these come from my need to experiment and play with the system. Good values might be 120 seconds for the timeout and 40 seconds for the sleeptime in a production environment.
