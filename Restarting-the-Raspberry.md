@@ -1,6 +1,6 @@
 # Restarting the RPi
 
-Starting with release [Release v2.14.0](https://github.com/jbaumann/attiny_daemon/tree/v2.14.0) the ATTiny_Daemon will only try to restart the Raspberry Pi once. Before this release, the restart was tried every `timeout`seconds. 
+Starting with release [Release v2.14.0](https://github.com/jbaumann/attiny_daemon/releases/tag/v2.14.0) the ATTiny_Daemon will only try to restart the Raspberry Pi once. Before this release, the restart was tried every `timeout`seconds. 
 
 If the restart is successful, normal operation commences. As soon as the communication with between RPi and ATTiny_Daemon is established again, the restart-counter is reset.
 
