@@ -52,6 +52,8 @@ The minimum you should read if you want to use the ATTiny Daemon are the followi
 
 [[LED Signals]]
 
+[[Restarting the Raspberry]]
+
 ### Modifying the UPS
 
 [[Modifying the Lusya UPS]]
