@@ -7,7 +7,7 @@ If we look at an ATTiny in sleep mode, then we can get to a sleep current of aro
 
 The following measurement of the current of the board shows this at 3V. Under normal circumstances the power consumption is even a little better, because the device under test was not connected to a Raspberry Pi, which means some of the pins were left floating and thus produced additional power consumption (floating input pins tend to oscillate, which leads to switching in the input gates and thus additional energy needed).
 
-!!!picture
+<img src="attiny_daemon full board 3000mV.png" width=50%>
 
 
 This means that with waking every second we get to an average power consumption of less than 600uA, and when we are below warn voltage this goes down even further to 175uA.
