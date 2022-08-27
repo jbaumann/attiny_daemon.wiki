@@ -1,6 +1,18 @@
 # Needed Current
 
-An ATTiny running at 8MHz needs around 5mA, while being in deep sleep it consumes around 200uA. The LED takes another 5mA when lit, which leads to around 1.1mA on average (assuming 100mS before going back to sleep). This goes down to under 600uA on average when we are below the warn voltage. Keeping in mind that a Raspberry Pi normally takes between 700m-1.000mA, I think that we are ok.
+
+An ATTiny running at 8MHz needs around 4-5 mA. The LED takes another 5mA when lit, but since we are turning it on for only very short times it doesn't really factor in (maybe another 0.1-0.2mA averaged over the active time). If we don't communicate over I2C then we can go back to sleep after a maybe 30-40 ms. If we communicate with the RPi (i.e., normal operation), then we can add a few milliseconds, which means we can assume around 50 ms of active time on average.
+
+If we look at an ATTiny in sleep mode, then we can get to a sleep current of around 350uA at 4V, and with a few tricks we can get to something like 30uA at 3V. Since at 4V we are in the normal operating range, there is nothing to worry about. And the reduction at 3V is very nice, because this means that with a lower voltage the ATTiny needs a lot less energy.
+
+The following measurement of the current of the board shows this at 3V. Under normal circumstances the power consumption is even a little better, because the device under test was not connected to a Raspberry Pi, which means some of the pins were left floating and thus produced additional power consumption (floating input pins tend to oscillate, which leads to switching in the input gates and thus additional energy needed).
+
+!!!picture
+
+
+This means that with waking every second we get to an average power consumption of less than 600uA, and when we are below warn voltage this goes down even further to 175uA.
+
+Keeping in mind that a Raspberry Pi normally takes between 700m-1.000mA, I think that we are ok.
 
 
 # Reducing the Energy Consumption
