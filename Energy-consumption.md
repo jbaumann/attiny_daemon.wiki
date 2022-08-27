@@ -5,9 +5,9 @@ An ATTiny running at 8MHz needs around 4-5 mA. The LED takes another 5mA when li
 
 If we look at an ATTiny in sleep mode, then we can get to a sleep current of around 350uA at 4V, and with a few tricks we can get to something like 30uA at 3V. Since at 4V we are in the normal operating range, there is nothing to worry about. And the reduction at 3V is very nice, because this means that with a lower voltage the ATTiny needs a lot less energy.
 
-The following measurement of the current of the board shows this at 3V. Under normal circumstances the power consumption is even a little better, because the device under test was not connected to a Raspberry Pi, which means some of the pins were left floating and thus produced additional power consumption (floating input pins tend to oscillate, which leads to switching in the input gates and thus additional energy needed).
+The following measurement of the current of the board shows this at 3V (this includes the voltage divider, which adds another 15-20uA). Under normal circumstances the power consumption is even a little better, because the device under test was not connected to a Raspberry Pi, which means some of the pins were left floating and thus produced additional power consumption (floating input pins tend to oscillate, which leads to switching in the input gates and thus additional energy needed).
 
-<img src="attiny_daemon full board 3000mV.png" width=50%>
+<img src="attiny_daemon full board 3000mV.png" width=100%>
 
 
 This means that with waking every second we get to an average power consumption of less than 600uA, and when we are below warn voltage this goes down even further to 175uA.
